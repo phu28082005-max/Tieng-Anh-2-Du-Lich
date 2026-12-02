@@ -1,0 +1,3156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Tiếng Anh Du Lịch 2 – 158 Câu Tương Tác</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+            },
+          },
+          boxShadow: {
+            card: '0 10px 30px -10px rgba(15, 23, 42, 0.08), 0 4px 12px -4px rgba(15, 23, 42, 0.04)',
+            soft: '0 4px 16px -4px rgba(15, 23, 42, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #f4f7f9;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-feedback {
+      animation: fadeSlideUp 0.22s ease-out forwards;
+    }
+
+    /* Custom subtle scrollbars */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-teal-100 selection:text-teal-900">
+  <!-- Top Navigation & App Header -->
+  <header class="bg-gradient-to-r from-teal-800 via-teal-700 to-sky-700 text-white shadow-md sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 border border-white/25">
+          <svg class="w-6 h-6 text-teal-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-display font-extrabold text-base sm:text-xl tracking-tight truncate">
+            Tiếng Anh Du Lịch 2 – Quiz Tương Tác (158 Câu)
+          </h1>
+          <p class="text-xs text-teal-100/90 truncate">
+            Bản dịch &amp; đáp án chuẩn • Giải thích chi tiết • Trộn câu hỏi &amp; đáp án mỗi lượt
+          </p>
+        </div>
+      </div>
+
+      <!-- View Switcher & Quick Restart -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="bg-black/20 p-1 rounded-xl flex items-center text-xs sm:text-sm font-semibold">
+          <button
+            id="tabQuizBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-lg bg-white text-teal-900 shadow-sm transition cursor-pointer"
+          >
+            Làm Quiz
+          </button>
+          <button
+            id="tabReferenceBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-lg text-white/90 hover:text-white transition cursor-pointer"
+          >
+            Tra cứu 158 câu
+          </button>
+        </div>
+        <button
+          id="headerRestartBtn"
+          type="button"
+          title="Làm lại & trộn ngẫu nhiên câu hỏi và đáp án"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm shadow-sm transition cursor-pointer"
+        >
+          <span>🔀</span>
+          <span>Làm lại &amp; Trộn mới</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6">
+    <!-- ==================== VIEW 1: QUIZ WORKSPACE ==================== -->
+    <div id="quizView" class="space-y-5">
+      <!-- Setup & Shuffle Configuration Panel -->
+      <section class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-4 sm:p-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 flex-1">
+            <!-- Category / Topic Filter -->
+            <div>
+              <label for="categorySelect" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
+                Chủ đề / Nhóm câu hỏi
+              </label>
+              <select
+                id="categorySelect"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 hover:bg-white px-3 py-2 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600 transition cursor-pointer"
+              >
+                <option value="all">Tất cả (158 câu)</option>
+                <option value="vocab">Từ vựng &amp; Ngữ pháp (001–070)</option>
+                <option value="dialogue">Hội thoại &amp; Tình huống (071–135)</option>
+                <option value="culture">Điểm đến, Văn hóa &amp; Lịch sử (136–158)</option>
+                <option value="flagged">Câu có chú thích / Lỗi đề gốc</option>
+              </select>
+            </div>
+
+            <!-- Number of Questions -->
+            <div>
+              <label for="countSelect" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
+                Số câu mỗi lượt làm
+              </label>
+              <select
+                id="countSelect"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 hover:bg-white px-3 py-2 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600 transition cursor-pointer"
+              >
+                <option value="all" selected>Tất cả câu trong nhóm</option>
+                <option value="15">15 câu</option>
+                <option value="30">30 câu</option>
+                <option value="50">50 câu</option>
+                <option value="100">100 câu</option>
+              </select>
+            </div>
+
+            <!-- Shuffle Questions Toggle -->
+            <div class="flex items-end">
+              <label class="w-full flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/80 px-3.5 py-2 cursor-pointer select-none hover:border-teal-300 transition">
+                <span class="text-sm font-semibold text-slate-700">Trộn câu hỏi</span>
+                <input
+                  id="shuffleQuestionsToggle"
+                  type="checkbox"
+                  checked
+                  class="w-4 h-4 accent-teal-700 rounded cursor-pointer"
+                />
+              </label>
+            </div>
+
+            <!-- Shuffle Options Toggle -->
+            <div class="flex items-end">
+              <label class="w-full flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/80 px-3.5 py-2 cursor-pointer select-none hover:border-teal-300 transition">
+                <span class="text-sm font-semibold text-slate-700">Trộn đáp án (A/B/C)</span>
+                <input
+                  id="shuffleOptionsToggle"
+                  type="checkbox"
+                  checked
+                  class="w-4 h-4 accent-teal-700 rounded cursor-pointer"
+                />
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2.5 lg:self-end shrink-0">
+            <button
+              id="startShuffleBtn"
+              type="button"
+              class="w-full lg:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 active:scale-[0.99] text-white font-bold text-sm shadow-sm transition cursor-pointer"
+            >
+              <span>🔀</span>
+              <span>Bắt đầu / Trộn đề mới</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Session Metrics & Progress -->
+        <div class="mt-4 pt-4 border-t border-slate-100">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-3">
+            <div class="rounded-xl bg-slate-50 border border-slate-200/70 px-3.5 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Tiến độ</div>
+              <div id="statProgress" class="text-base sm:text-lg font-extrabold text-slate-800">0 / 158</div>
+            </div>
+            <div class="rounded-xl bg-emerald-50/80 border border-emerald-200/70 px-3.5 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Đúng</div>
+              <div id="statCorrect" class="text-base sm:text-lg font-extrabold text-emerald-700">0</div>
+            </div>
+            <div class="rounded-xl bg-rose-50/80 border border-rose-200/70 px-3.5 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-rose-700">Sai</div>
+              <div id="statWrong" class="text-base sm:text-lg font-extrabold text-rose-700">0</div>
+            </div>
+            <div class="rounded-xl bg-amber-50/80 border border-amber-200/70 px-3.5 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Chuỗi đúng / Điểm</div>
+              <div id="statStreakScore" class="text-base sm:text-lg font-extrabold text-amber-900">0 🔥 • 0%</div>
+            </div>
+          </div>
+
+          <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+            <div
+              id="progressBarFill"
+              class="h-full bg-gradient-to-r from-teal-600 to-sky-500 rounded-full transition-all duration-300"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Quiz Grid: Question Card + Navigator -->
+      <div id="activeQuizGrid" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Main Question Card -->
+        <article id="questionCard" class="lg:col-span-8 bg-white rounded-2xl border border-slate-200/90 shadow-card p-5 sm:p-7">
+          <!-- Badges Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="qCounterBadge" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold bg-teal-100 text-teal-900">
+                Câu 1 / 158
+              </span>
+              <span id="qSourceBadge" class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600">
+                Đề gốc: CÂU 001
+              </span>
+              <span id="qCategoryBadge" class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200/70">
+                Từ vựng &amp; Ngữ pháp
+              </span>
+            </div>
+            <span id="qStatusPill" class="text-xs font-bold text-slate-400">Chưa trả lời</span>
+          </div>
+
+          <!-- English Question Prompt -->
+          <div
+            id="questionPrompt"
+            class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed mb-5 whitespace-pre-line bg-slate-50/70 border border-slate-200/70 rounded-xl p-4"
+          ></div>
+
+          <!-- Choices Container -->
+          <div id="optionsContainer" class="space-y-3"></div>
+
+          <!-- Instant Feedback Panel (Shown Immediately After Selecting an Option) -->
+          <div
+            id="feedbackPanel"
+            class="hidden mt-6 rounded-2xl border p-4 sm:p-5 space-y-3.5 animate-feedback"
+            aria-live="polite"
+          >
+            <div class="flex items-start justify-between gap-3">
+              <div id="feedbackTitle" class="font-display font-extrabold text-base sm:text-lg"></div>
+            </div>
+
+            <div class="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-teal-800 mb-1">
+                🇻🇳 Dịch nghĩa câu hỏi
+              </div>
+              <p id="feedbackTranslation" class="text-sm sm:text-[15px] font-medium text-slate-800 leading-relaxed"></p>
+            </div>
+
+            <div class="rounded-xl bg-white/90 border border-slate-200/80 p-3.5">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-sky-800 mb-1">
+                💡 Giải thích chi tiết
+              </div>
+              <p id="feedbackExplanation" class="text-sm sm:text-[15px] text-slate-700 leading-relaxed"></p>
+            </div>
+
+            <div
+              id="feedbackSourceNote"
+              class="hidden rounded-xl bg-amber-50 border border-amber-300 text-amber-950 p-3 text-xs sm:text-sm font-medium"
+            ></div>
+          </div>
+
+          <!-- Card Navigation Footer -->
+          <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+            <button
+              id="prevQuestionBtn"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 disabled:opacity-40 disabled:pointer-events-none text-slate-800 font-bold text-sm transition cursor-pointer"
+            >
+              <span>←</span>
+              <span>Câu trước</span>
+            </button>
+
+            <div class="flex items-center gap-2.5">
+              <button
+                id="finishEarlyBtn"
+                type="button"
+                class="px-3.5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer"
+              >
+                Nộp &amp; Xem kết quả
+              </button>
+              <button
+                id="nextQuestionBtn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-sm shadow-sm transition cursor-pointer"
+              >
+                <span>Câu tiếp theo</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sidebar Navigator Panel -->
+        <aside class="lg:col-span-4 bg-white rounded-2xl border border-slate-200/90 shadow-soft p-4 sm:p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="font-display font-bold text-sm uppercase tracking-wider text-slate-600">
+              Danh sách câu hỏi
+            </h2>
+            <span id="navSummaryText" class="text-xs font-semibold text-slate-400"></span>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 text-[11px] font-semibold text-slate-500 mb-3 pb-3 border-b border-slate-100">
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded bg-teal-700 inline-block"></span> Hiện tại
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded bg-emerald-100 border border-emerald-500 inline-block"></span> Đúng
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded bg-rose-100 border border-rose-500 inline-block"></span> Sai
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded bg-slate-100 border border-slate-300 inline-block"></span> Chưa làm
+            </span>
+          </div>
+
+          <div
+            id="questionNavigatorGrid"
+            class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-6 gap-1.5 max-h-[380px] overflow-y-auto pr-1"
+          ></div>
+
+          <div class="mt-4 pt-3 border-t border-slate-100">
+            <button
+              id="sidebarShuffleBtn"
+              type="button"
+              class="w-full py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs sm:text-sm shadow-sm transition cursor-pointer"
+            >
+              🔀 Làm lại &amp; Trộn câu + đáp án
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ==================== SUMMARY / RESULTS SCREEN ==================== -->
+      <section id="summarySection" class="hidden bg-white rounded-2xl border border-slate-200/90 shadow-card p-6 sm:p-8">
+        <div class="max-w-3xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-xs font-extrabold uppercase tracking-wider mb-3">
+            Kết quả lượt làm bài
+          </div>
+          <h2 id="summaryHeadline" class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900"></h2>
+          <p id="summarySubtext" class="text-slate-600 mt-1.5 text-sm sm:text-base"></p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 my-6 text-left">
+            <div class="rounded-2xl bg-teal-50 border border-teal-200 p-4">
+              <div class="text-xs font-bold uppercase text-teal-700">Tỷ lệ đúng</div>
+              <div id="sumPercent" class="text-2xl sm:text-3xl font-extrabold text-teal-900 mt-1">0%</div>
+            </div>
+            <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-4">
+              <div class="text-xs font-bold uppercase text-emerald-700">Số câu đúng</div>
+              <div id="sumCorrect" class="text-2xl sm:text-3xl font-extrabold text-emerald-800 mt-1">0</div>
+            </div>
+            <div class="rounded-2xl bg-rose-50 border border-rose-200 p-4">
+              <div class="text-xs font-bold uppercase text-rose-700">Số câu sai</div>
+              <div id="sumWrong" class="text-2xl sm:text-3xl font-extrabold text-rose-800 mt-1">0</div>
+            </div>
+            <div class="rounded-2xl bg-slate-100 border border-slate-200 p-4">
+              <div class="text-xs font-bold uppercase text-slate-600">Chưa trả lời</div>
+              <div id="sumUnanswered" class="text-2xl sm:text-3xl font-extrabold text-slate-800 mt-1">0</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <button
+              id="summaryReshuffleBtn"
+              type="button"
+              class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-extrabold text-sm sm:text-base shadow-sm transition cursor-pointer"
+            >
+              <span>🔀</span>
+              <span>Làm lại &amp; Trộn đề mới</span>
+            </button>
+            <button
+              id="summaryReviewAllBtn"
+              type="button"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm sm:text-base transition cursor-pointer"
+            >
+              <span>📖</span>
+              <span>Xem lại từng câu lượt này</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Missed Questions Review List -->
+        <div id="missedReviewWrap" class="mt-8 pt-6 border-t border-slate-200 max-w-4xl mx-auto hidden">
+          <h3 class="font-display text-lg font-extrabold text-rose-800 mb-4">
+            Các câu chưa đúng / cần ôn lại (<span id="missedCountLabel">0</span>)
+          </h3>
+          <div id="missedReviewList" class="space-y-4"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 2: 158-QUESTION REFERENCE BANK ==================== -->
+    <section id="referenceView" class="hidden space-y-5">
+      <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft p-4 sm:p-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+              Bảng Tra Cứu Toàn Bộ 158 Câu (Tiếng Anh Du Lịch 2)
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500">
+              Tìm kiếm nhanh theo từ khóa tiếng Anh, nghĩa tiếng Việt, số câu hoặc xem các câu có chú thích đề gốc.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2.5 md:w-96">
+            <input
+              id="refSearchInput"
+              type="search"
+              placeholder="Tìm từ khóa, địa danh, số câu (vd: 035, visa, Sầm Sơn)..."
+              class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white px-3.5 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-teal-600"
+            />
+          </div>
+        </div>
+        <div class="mt-3 flex items-center justify-between text-xs font-semibold text-slate-500">
+          <span id="refResultCount">Hiển thị 158 / 158 câu</span>
+          <button
+            id="refClearBtn"
+            type="button"
+            class="text-teal-700 hover:underline font-bold cursor-pointer"
+          >
+            Xóa bộ lọc tìm kiếm
+          </button>
+        </div>
+      </div>
+
+      <div id="referenceCardsList" class="space-y-3.5"></div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 py-4 px-4 text-center text-xs text-slate-500">
+    Quiz Tiếng Anh Du Lịch 2 • Đầy đủ 158 câu kèm bản dịch nghĩa &amp; giải thích • Hỗ trợ làm lại &amp; trộn ngẫu nhiên không giới hạn.
+  </footer>
+
+  <script>
+    /**
+     * Full 158-question bank from "BẢN DỊCH VÀ ĐÁP ÁN – TIẾNG ANH DU LỊCH 2".
+     * Each item includes:
+     * - id: 1..158 (displayed as CÂU 001..158)
+     * - cat: 'vocab' (001-070) | 'dialogue' (071-135) | 'culture' (136-158)
+     * - q: exact English question text
+     * - trans: Vietnamese translation of the question
+     * - opts: array of { k: 'A'|'B'|'C', t: English option text, tr: Vietnamese translation }
+     * - ans: official expected option key ('A'|'B'|'C')
+     * - exp: helpful Vietnamese explanation
+     * - note: optional note on source document glitches/anomalies
+     */
+    const QUESTIONS_BANK = [
+      {
+        id: 1,
+        cat: "vocab",
+        q: "Attention please, just some bottles of wine in the Wine Castle are ........grape.",
+        trans: "Xin chú ý, chỉ một số chai rượu vang ở Lâu đài Rượu được làm từ nho.",
+        opts: [
+          { k: "A", t: "Made from", tr: "Được làm từ" },
+          { k: "B", t: "Made by", tr: "Được làm bởi" },
+          { k: "C", t: "Made in", tr: "Được sản xuất tại" },
+        ],
+        ans: "A",
+        exp: "Dùng 'made from' khi nguyên liệu gốc (grape - nho) trải qua quá trình chế biến/lên men để tạo thành sản phẩm mới (wine - rượu vang). 'Made by' dùng cho người/nhà sản xuất; 'made in' dùng cho địa điểm.",
+      },
+      {
+        id: 2,
+        cat: "vocab",
+        q: "We have landed at Noi Bai International Airport. Please remain seated until the aircraft has come to a complete stop and the Captain……the fasten-seat-belt sign. Thank you!",
+        trans: "Chúng ta đã hạ cánh tại sân bay quốc tế Nội Bài. Vui lòng ngồi yên cho đến khi máy bay dừng hẳn và cơ trưởng tắt đèn báo thắt dây an toàn.",
+        opts: [
+          { k: "A", t: "Turns on", tr: "Bật" },
+          { k: "B", t: "Turns off", tr: "Tắt" },
+          { k: "C", t: "Opens", tr: "Mở" },
+        ],
+        ans: "B",
+        exp: "Khi máy bay đã dừng hẳn ('come to a complete stop'), cơ trưởng tắt ('turns off') đèn báo thắt dây an toàn để hành khách có thể rời ghế.",
+      },
+      {
+        id: 3,
+        cat: "vocab",
+        q: "Welcome to Noi Bai International Airport. Please check around your seat for any personal………you may have brought on board with you. Thank you!",
+        trans: "Chào mừng đến sân bay quốc tế Nội Bài. Vui lòng kiểm tra quanh chỗ ngồi xem có đồ dùng cá nhân nào bạn mang lên máy bay không.",
+        opts: [
+          { k: "A", t: "Bags", tr: "Túi xách" },
+          { k: "B", t: "Items", tr: "Đồ vật / món đồ" },
+          { k: "C", t: "Belongings", tr: "Đồ dùng cá nhân" },
+        ],
+        ans: "C",
+        exp: "'Personal belongings' là cụm từ chuẩn trong tiếng Anh du lịch/hàng không chỉ đồ đạc, tài sản cá nhân của hành khách.",
+      },
+      {
+        id: 4,
+        cat: "vocab",
+        q: "According to Vietnam Immigration regulations, All passengers must complete an I-94 Form. Please make sure that you write clearly and in………letters.",
+        trans: "Theo quy định xuất nhập cảnh Việt Nam, tất cả hành khách phải điền mẫu I-94. Hãy viết rõ ràng bằng chữ in hoa.",
+        opts: [
+          { k: "A", t: "Italic", tr: "Chữ nghiêng" },
+          { k: "B", t: "Capital", tr: "Chữ in hoa" },
+          { k: "C", t: "Bold", tr: "Chữ đậm" },
+        ],
+        ans: "B",
+        exp: "Cụm từ 'in capital letters' nghĩa là viết bằng chữ in hoa (chữ hoa), thường được yêu cầu khi điền tờ khai/biểu mẫu xuất nhập cảnh.",
+      },
+      {
+        id: 5,
+        cat: "vocab",
+        q: "……..David Chang and all the members of his crew thank you for flying with us today. We hope that you enjoyed your flight and we will see you on board again soon.",
+        trans: "Cơ trưởng David Chang và toàn bộ phi hành đoàn cảm ơn quý khách đã bay cùng chúng tôi hôm nay.",
+        opts: [
+          { k: "A", t: "Captain", tr: "Cơ trưởng" },
+          { k: "B", t: "Flight attendant", tr: "Tiếp viên hàng không" },
+          { k: "C", t: "Ground staff", tr: "Nhân viên mặt đất" },
+        ],
+        ans: "A",
+        exp: "Người đứng đầu phi hành đoàn ('all the members of his crew') điều khiển chuyến bay là cơ trưởng (Captain).",
+      },
+      {
+        id: 6,
+        cat: "vocab",
+        q: "In case your baggage hasn’t arrived yet, remember to report it at the lost……..",
+        trans: "Nếu hành lý chưa đến, hãy nhớ trình báo tại quầy hành lý thất lạc.",
+        opts: [
+          { k: "A", t: "Baggage carousel", tr: "Băng chuyền hành lý" },
+          { k: "B", t: "Baggage counter", tr: "Quầy hành lý" },
+          { k: "C", t: "Baggage allowance", tr: "Hạn mức hành lý" },
+        ],
+        ans: "B",
+        exp: "Khi hành lý thất lạc hoặc chưa ra tới nơi, hành khách đến trình báo tại quầy hành lý ('baggage counter').",
+      },
+      {
+        id: 7,
+        cat: "vocab",
+        q: "We charge ………$10 for commission, which brings your total to $490 for four nights.",
+        trans: "Chúng tôi tính thêm 10 đô la phí hoa hồng, tổng cộng là 490 đô la cho bốn đêm.",
+        opts: [
+          { k: "A", t: "Extra", tr: "Thêm" },
+          { k: "B", t: "Expected", tr: "Được mong đợi / dự kiến" },
+          { k: "C", t: "Currency", tr: "Tiền tệ" },
+        ],
+        ans: "A",
+        exp: "'Charge an extra $10' nghĩa là tính thêm khoản phụ phí/hoa hồng là 10 USD.",
+      },
+      {
+        id: 8,
+        cat: "vocab",
+        q: "I’d……. to travel to Paris with my friends.",
+        trans: "Tôi muốn đi du lịch Paris cùng bạn bè.",
+        opts: [
+          { k: "A", t: "Would", tr: "Sẽ" },
+          { k: "B", t: "Like", tr: "Thích" },
+          { k: "C", t: "Would like", tr: "Muốn" },
+        ],
+        ans: "B",
+        exp: "'I'd' là dạng rút gọn của 'I would', nên ta điền 'like' để tạo thành cấu trúc 'I'd like to + V' (tôi muốn làm gì).",
+      },
+      {
+        id: 9,
+        cat: "vocab",
+        q: "When you go through immigration, you’ll have to show the……..your Disembarkation Card and Passport.",
+        trans: "Khi làm thủ tục nhập cảnh, bạn phải xuất trình thẻ rời đi và hộ chiếu cho nhân viên chức trách.",
+        opts: [
+          { k: "A", t: "Flight attendants", tr: "Các tiếp viên hàng không" },
+          { k: "B", t: "Cabin Crews", tr: "Phi hành đoàn / tổ tiếp viên" },
+          { k: "C", t: "Officials", tr: "Các nhân viên chức trách" },
+        ],
+        ans: "C",
+        exp: "Tại khu vực xuất nhập cảnh ('immigration'), hành khách xuất trình hộ chiếu và tờ khai cho cán bộ/nhân viên chức trách ('officials').",
+      },
+      {
+        id: 10,
+        cat: "vocab",
+        q: "As a foreign visitor, you may be able to get a further tax………if you purchase items at duty- free shop.",
+        trans: "Là khách nước ngoài, bạn có thể được hoàn thuế thêm nếu mua hàng tại cửa hàng miễn thuế.",
+        opts: [
+          { k: "A", t: "Return", tr: "Trở về / khứ hồi" },
+          { k: "B", t: "Repeat", tr: "Lặp lại" },
+          { k: "C", t: "Refund", tr: "Hoàn tiền" },
+        ],
+        ans: "C",
+        exp: "'Tax refund' là cụm từ cố định chỉ việc hoàn thuế cho du khách nước ngoài.",
+      },
+      {
+        id: 11,
+        cat: "vocab",
+        q: "What means of…….should I take to get to the Ho Dynasty Citadel?",
+        trans: "Tôi nên đi bằng phương tiện gì để đến Thành nhà Hồ?",
+        opts: [
+          { k: "A", t: "Transportation", tr: "Giao thông vận tải" },
+          { k: "B", t: "Vehicle", tr: "Phương tiện" },
+          { k: "C", t: "Motorbike", tr: "Xe máy" },
+        ],
+        ans: "A",
+        exp: "'Means of transportation' là cụm danh từ chuẩn nghĩa là phương tiện giao thông/đi lại.",
+      },
+      {
+        id: 12,
+        cat: "vocab",
+        q: "In case you lose any your belongings in a public place, please check at the…….office.",
+        trans: "Nếu làm mất đồ ở nơi công cộng, vui lòng đến văn phòng đồ thất lạc.",
+        opts: [
+          { k: "A", t: "Lost and Found", tr: "Quầy tìm đồ thất lạc" },
+          { k: "B", t: "Receptionist", tr: "Nhân viên lễ tân" },
+          { k: "C", t: "Counter", tr: "Quầy" },
+        ],
+        ans: "A",
+        exp: "'Lost and Found office' là phòng/quầy tìm đồ thất lạc tại các địa điểm công cộng, nhà ga, sân bay.",
+      },
+      {
+        id: 13,
+        cat: "vocab",
+        q: "The flight time today is 12 hours and 10 minutes. Our………time of arrival is 10.40 am local time.",
+        trans: "Thời gian bay hôm nay là 12 giờ 10 phút. Thời gian đến dự kiến của chúng ta là 10 giờ 40 sáng giờ địa phương.",
+        opts: [
+          { k: "A", t: "Landing", tr: "Hạ cánh" },
+          { k: "B", t: "Takeoff", tr: "Cất cánh" },
+          { k: "C", t: "Expected", tr: "Được mong đợi / dự kiến" },
+        ],
+        ans: "C",
+        exp: "'Expected time of arrival' nghĩa là thời gian đến dự kiến.",
+      },
+      {
+        id: 14,
+        cat: "vocab",
+        q: "Please note that it is strictly…………to use laptop computers, mobile phones, or electronic devices during take-off and landing our plane.",
+        trans: "Xin lưu ý, nghiêm cấm sử dụng máy tính xách tay, điện thoại di động hoặc thiết bị điện tử khi máy bay cất cánh và hạ cánh.",
+        opts: [
+          { k: "A", t: "Prohibited", tr: "Bị cấm" },
+          { k: "B", t: "Announced", tr: "Được thông báo" },
+          { k: "C", t: "Allowed", tr: "Được phép" },
+        ],
+        ans: "A",
+        exp: "'Strictly prohibited' nghĩa là bị nghiêm cấm để đảm bảo an toàn hàng không khi cất và hạ cánh.",
+      },
+      {
+        id: 15,
+        cat: "vocab",
+        q: "Two places that are famous for …………are Las Vegas and Macau.",
+        trans: "Hai địa điểm nổi tiếng về Đánh bạc là Las Vegas và Ma Cao.",
+        opts: [
+          { k: "A", t: "Football", tr: "Bóng đá" },
+          { k: "B", t: "Coaching", tr: "Huấn luyện" },
+          { k: "C", t: "Gambling", tr: "Đánh bạc" },
+        ],
+        ans: "C",
+        exp: "Las Vegas (Mỹ) và Macau (Trung Quốc) nổi tiếng thế giới về sòng bạc và trò chơi/đánh bạc ('gambling').",
+      },
+      {
+        id: 16,
+        cat: "vocab",
+        q: "A little after……., the cabin crew will bring around the dining cart with drinks and a snack.",
+        trans: "Một lúc sau khi cất cánh, tiếp viên sẽ đẩy xe phục vụ đồ uống và đồ ăn nhẹ.",
+        opts: [
+          { k: "A", t: "Takeover", tr: "Sự tiếp quản" },
+          { k: "B", t: "Take after", tr: "Giống (ai đó)" },
+          { k: "C", t: "Takeoff", tr: "Cất cánh" },
+        ],
+        ans: "C",
+        exp: "'After takeoff' nghĩa là sau khi máy bay cất cánh; tiếp viên bắt đầu phục vụ đồ ăn nhẹ và đồ uống.",
+      },
+      {
+        id: 17,
+        cat: "vocab",
+        q: "During………., the fasten-seat-belt signs will be turned on, meaning you must stay in your seat.",
+        trans: "Trong lúc nhiễu động, đèn báo thắt dây an toàn sẽ bật, nghĩa là bạn phải ngồi yên tại chỗ.",
+        opts: [
+          { k: "A", t: "Distance", tr: "Khoảng cách" },
+          { k: "B", t: "Ambulance", tr: "Xe cứu thương" },
+          { k: "C", t: "Turbulence", tr: "Sự nhiễu động (không khí)" },
+        ],
+        ans: "C",
+        exp: "'Turbulence' là nhiễu động không khí làm máy bay rung lắc, lúc này đèn thắt dây an toàn bật và khách cần ngồi yên.",
+      },
+      {
+        id: 18,
+        cat: "vocab",
+        q: "Attention! Please return to your seats and put your seatbacks in the…….position.",
+        trans: "Xin chú ý! Vui lòng trở về chỗ ngồi và dựng thẳng lưng ghế.",
+        opts: [
+          { k: "A", t: "Upright", tr: "Thẳng đứng" },
+          { k: "B", t: "Left", tr: "Bên trái" },
+          { k: "C", t: "Right", tr: "Bên phải" },
+        ],
+        ans: "A",
+        exp: "'In the upright position' là tư thế thẳng đứng của lưng ghế máy bay.",
+      },
+      {
+        id: 19,
+        cat: "vocab",
+        q: "It is now possible to enjoy in-flight entertainment on our flight. Please do not hesitate to contact a …………if you need to be helped.",
+        trans: "Hiện nay, hành khách có thể thưởng thức chương trình giải trí trên chuyến bay. Hãy liên hệ một tiếp viên nếu cần hỗ trợ.",
+        opts: [
+          { k: "A", t: "Receptionist", tr: "Nhân viên lễ tân" },
+          { k: "B", t: "Crew member", tr: "Thành viên phi hành đoàn" },
+          { k: "C", t: "Flight attendant", tr: "Tiếp viên hàng không" },
+        ],
+        ans: "C",
+        exp: "Trên khoang máy bay, người trực tiếp phục vụ và hỗ trợ hành khách là tiếp viên hàng không ('flight attendant').",
+      },
+      {
+        id: 20,
+        cat: "vocab",
+        q: "We are landing …………. Please listen carefully to the following instructions.",
+        trans: "Chúng ta sẽ hạ cánh trong ít phút nữa. Vui lòng nghe kỹ các hướng dẫn sau.",
+        opts: [
+          { k: "A", t: "Briefly", tr: "Một cách ngắn gọn" },
+          { k: "B", t: "Shortly", tr: "Sớm / trong thời gian ngắn" },
+          { k: "C", t: "Nearly", tr: "Gần như" },
+        ],
+        ans: "B",
+        exp: "'Landing shortly' nghĩa là sắp hạ cánh / sẽ hạ cánh trong ít phút tới.",
+      },
+      {
+        id: 21,
+        cat: "vocab",
+        q: "We are sorry to inform you that due to weather conditions in Thanh Hoa, it is necessary for us to ……………our flight to Noi Bai Airport.",
+        trans: "Do điều kiện thời tiết tại Thanh Hóa, chúng tôi buộc phải chuyển hướng chuyến bay đến sân bay Nội Bài.",
+        opts: [
+          { k: "A", t: "Check-in", tr: "Thủ tục làm thủ tục" },
+          { k: "B", t: "Divert", tr: "Chuyển hướng" },
+          { k: "C", t: "Check-out", tr: "Thủ tục trả phòng" },
+        ],
+        ans: "B",
+        exp: "'Divert a flight' nghĩa là chuyển hướng chuyến bay sang một sân bay khác do điều kiện thời tiết.",
+      },
+      {
+        id: 22,
+        cat: "vocab",
+        q: "I’d like to book a ……..ticket to Tho Xuan Airport, please.",
+        trans: "Tôi muốn đặt vé khứ hồi đến sân bay Thọ Xuân.",
+        opts: [
+          { k: "A", t: "Delay", tr: "Sự trì hoãn" },
+          { k: "B", t: "Free", tr: "Miễn phí / rảnh" },
+          { k: "C", t: "Round-trip", tr: "Khứ hồi" },
+        ],
+        ans: "C",
+        exp: "'Round-trip ticket' là vé khứ hồi (cả chiều đi và chiều về).",
+      },
+      {
+        id: 23,
+        cat: "vocab",
+        q: "My family would like to …… the ticket to Paris on 27th of October.",
+        trans: "Gia đình tôi muốn mua vé đi Paris vào ngày 27 tháng 10.",
+        opts: [
+          { k: "A", t: "Go", tr: "Đi" },
+          { k: "B", t: "Buy", tr: "Mua" },
+          { k: "C", t: "Travel", tr: "Du lịch" },
+        ],
+        ans: "B",
+        exp: "Với danh từ 'the ticket', động từ đúng là 'buy' (mua vé).",
+      },
+      {
+        id: 24,
+        cat: "vocab",
+        q: "A……flight is usually more expensive than one that requires you to transfer.",
+        trans: "Chuyến bay thẳng thường đắt hơn chuyến bay phải quá cảnh.",
+        opts: [
+          { k: "A", t: "One-way", tr: "Một chiều" },
+          { k: "B", t: "Connecting", tr: "Quá cảnh / nối chuyến" },
+          { k: "C", t: "Direct", tr: "Trực tiếp" },
+        ],
+        ans: "C",
+        exp: "'Direct flight' (chuyến bay thẳng) thường có giá cao hơn chuyến phải chuyển/nối chuyến ('transfer').",
+      },
+      {
+        id: 25,
+        cat: "vocab",
+        q: "………may or may not be included in the tour package, but it’s always better to arrange your own insurance anyway.",
+        trans: "Bảo hiểm du lịch có thể có hoặc không nằm trong gói tour, nhưng tốt hơn bạn nên tự thu xếp bảo hiểm.",
+        opts: [
+          { k: "A", t: "Travel insurance", tr: "Bảo hiểm du lịch" },
+          { k: "B", t: "Flight ticket", tr: "Vé máy bay" },
+          { k: "C", t: "Accommodation", tr: "Chỗ ở / nơi lưu trú" },
+        ],
+        ans: "A",
+        exp: "Vế sau có 'arrange your own insurance', nên chủ ngữ tương ứng là 'Travel insurance' (bảo hiểm du lịch).",
+      },
+      {
+        id: 26,
+        cat: "vocab",
+        q: "For many countries, you won’t need a ……for a short holiday.",
+        trans: "Ở nhiều quốc gia, bạn không cần thị thực cho kỳ nghỉ ngắn ngày.",
+        opts: [
+          { k: "A", t: "Passport", tr: "Hộ chiếu" },
+          { k: "B", t: "Identification Card", tr: "Thẻ căn cước / chứng minh nhân dân" },
+          { k: "C", t: "Visa", tr: "Thị thực" },
+        ],
+        ans: "C",
+        exp: "'Visa' là thị thực nhập cảnh; nhiều nước miễn thị thực cho kỳ nghỉ ngắn ngày.",
+      },
+      {
+        id: 27,
+        cat: "vocab",
+        q: "Please put me on the…….. if there is no available seat on that flight.",
+        trans: "Nếu chuyến bay không còn ghế trống, vui lòng đưa tôi vào danh sách chờ.",
+        opts: [
+          { k: "A", t: "Café Lounge", tr: "Phòng chờ cà phê" },
+          { k: "B", t: "Waiting- list", tr: "Danh sách chờ" },
+          { k: "C", t: "Airport", tr: "Sân bay" },
+        ],
+        ans: "B",
+        exp: "'Waiting list' là danh sách chờ khi chuyến bay đã hết chỗ ('no available seat').",
+      },
+      {
+        id: 28,
+        cat: "vocab",
+        q: "Can I please have a seat….the window?",
+        trans: "Tôi có thể ngồi ở ghế cạnh cửa sổ không?",
+        opts: [
+          { k: "A", t: "In", tr: "Trong / ở trong" },
+          { k: "B", t: "On", tr: "Trên" },
+          { k: "C", t: "Next to", tr: "Bên cạnh" },
+        ],
+        ans: "C",
+        exp: "'A seat next to the window' nghĩa là ghế cạnh cửa sổ.",
+      },
+      {
+        id: 29,
+        cat: "vocab",
+        q: "Is it possible for me to upgrade my ticket from economy to………class?",
+        trans: "Tôi có thể nâng hạng vé phổ thông lên hạng thương gia không?",
+        opts: [
+          { k: "A", t: "Lower", tr: "Thấp hơn" },
+          { k: "B", t: "The second round", tr: "Vòng thứ hai" },
+          { k: "C", t: "Business", tr: "Kinh doanh / hạng thương gia" },
+        ],
+        ans: "C",
+        exp: "'Business class' là hạng thương gia, thường được nâng cấp từ hạng phổ thông ('economy class').",
+      },
+      {
+        id: 30,
+        cat: "vocab",
+        q: "Attention please! Vietnam Airlines flight VN124 at 07.45 p.m. to HCM City has been…. All passengers will be transferred to flight VN124 leaving at 9.25 p.m. Thank you!",
+        trans: "Chuyến bay VN124 đi TP. Hồ Chí Minh đã bị hoãn; hành khách sẽ được chuyển sang chuyến bay khởi hành lúc 9 giờ 25.",
+        opts: [
+          { k: "A", t: "Arrived", tr: "Đã đến" },
+          { k: "B", t: "Delayed", tr: "Bị trì hoãn" },
+          { k: "C", t: "Canceled", tr: "Bị hủy" },
+        ],
+        ans: "B",
+        exp: "Chuyến bay dời giờ khởi hành sang muộn hơn (9:25 p.m.) là bị hoãn ('delayed').",
+      },
+      {
+        id: 31,
+        cat: "vocab",
+        q: "The ……..code for Vietnam is 0084.",
+        trans: "Mã quốc gia của Việt Nam là 0084.",
+        opts: [
+          { k: "A", t: "Countryside", tr: "Vùng nông thôn" },
+          { k: "B", t: "Postal", tr: "Thuộc bưu chính" },
+          { k: "C", t: "Country", tr: "Đất nước" },
+        ],
+        ans: "C",
+        exp: "'Country code' là mã quốc gia (ví dụ mã gọi quốc tế của Việt Nam).",
+      },
+      {
+        id: 32,
+        cat: "vocab",
+        q: "Attention please! Vietnam Airlines flight 450 to Phu Quoc will now begin…..",
+        trans: "Chuyến bay 450 của Vietnam Airlines đi Phú Quốc bắt đầu lên máy bay.",
+        opts: [
+          { k: "A", t: "Opening", tr: "Sự mở cửa / khai mạc" },
+          { k: "B", t: "Boarding", tr: "Lên máy bay" },
+          { k: "C", t: "Flying", tr: "Đang bay" },
+        ],
+        ans: "B",
+        exp: "'Begin boarding' là thông báo chuyến bay bắt đầu cho hành khách lên tàu bay.",
+      },
+      {
+        id: 33,
+        cat: "vocab",
+        q: "If you take the……..to the upper level, you’ll see the boarding gate from there.",
+        trans: "Nếu đi thang cuốn lên tầng trên, bạn sẽ nhìn thấy cửa ra máy bay.",
+        opts: [
+          { k: "A", t: "Car", tr: "Ô tô" },
+          { k: "B", t: "Escalator", tr: "Thang cuốn" },
+          { k: "C", t: "Taxi", tr: "Xe taxi" },
+        ],
+        ans: "B",
+        exp: "Trong nhà ga sân bay, di chuyển lên tầng trên ('upper level') thường đi bằng thang cuốn ('escalator').",
+      },
+      {
+        id: 34,
+        cat: "vocab",
+        q: "If you are not a citizen of the country you’re visiting, you’ll have to line up at the non-citizens……..",
+        trans: "Nếu bạn không phải công dân của quốc gia đang đến, bạn phải xếp hàng tại quầy dành cho người nước ngoài.",
+        opts: [
+          { k: "A", t: "Window", tr: "Cửa sổ" },
+          { k: "B", t: "Form", tr: "Biểu mẫu" },
+          { k: "C", t: "Place", tr: "Địa điểm" },
+        ],
+        ans: "A",
+        exp: "Tại khu vực làm thủ tục xuất nhập cảnh/hải quan, 'window' chỉ ô/quầy phục vụ khách.",
+      },
+      {
+        id: 35,
+        cat: "vocab",
+        q: "If you are a fan of sport events, don’t miss out that ……….tour to Fansipan mountain has an unforgettable experience.",
+        trans: "Nếu thích các hoạt động thể thao, đừng bỏ lỡ chuyến đi bộ đường dài đến núi Fansipan.",
+        opts: [
+          { k: "A", t: "Running", tr: "Chạy bộ" },
+          { k: "B", t: "Walking", tr: "Đi bộ" },
+          { k: "C", t: "Trekking", tr: "Đi bộ đường dài / leo núi" },
+        ],
+        ans: "C",
+        exp: "'Trekking tour' là chuyến đi bộ đường dài/leo núi khám phá địa hình tự nhiên như Fansipan.",
+      },
+      {
+        id: 36,
+        cat: "vocab",
+        q: "Could you please ……..me up at my hotel?",
+        trans: "Bạn có thể đón tôi tại khách sạn được không?",
+        opts: [
+          { k: "A", t: "Pick", tr: "Đón / chọn" },
+          { k: "B", t: "Wake", tr: "Đánh thức" },
+          { k: "C", t: "Put", tr: "Đặt / để" },
+        ],
+        ans: "A",
+        exp: "Cụm động từ 'pick somebody up' nghĩa là đón ai đó.",
+      },
+      {
+        id: 37,
+        cat: "vocab",
+        q: "Many museums and galleries will……..you to store any big bags in a locker before you enter.",
+        trans: "Nhiều bảo tàng và phòng trưng bày yêu cầu bạn cất túi lớn vào tủ khóa trước khi vào.",
+        opts: [
+          { k: "A", t: "Require", tr: "Yêu cầu" },
+          { k: "B", t: "Repeat", tr: "Lặp lại" },
+          { k: "C", t: "Return", tr: "Trở về / khứ hồi" },
+        ],
+        ans: "A",
+        exp: "'Require somebody to do something' nghĩa là yêu cầu/bắt buộc ai làm gì.",
+      },
+      {
+        id: 38,
+        cat: "vocab",
+        q: "……can I board a sightseeing bus?",
+        trans: "Tôi có thể lên xe buýt tham quan ở đâu?",
+        opts: [
+          { k: "A", t: "Where", tr: "Ở đâu" },
+          { k: "B", t: "What", tr: "Cái gì" },
+          { k: "C", t: "Which", tr: "Cái nào" },
+        ],
+        ans: "A",
+        exp: "Hỏi địa điểm lên xe ('board a sightseeing bus') dùng từ để hỏi 'Where' (ở đâu).",
+      },
+      {
+        id: 39,
+        cat: "vocab",
+        q: "Excuse me! I ….. a chicken burger, but this is a fish sandwich.",
+        trans: "Xin lỗi! Tôi đã gọi bánh mì kẹp thịt gà, nhưng đây lại là bánh mì kẹp cá.",
+        opts: [
+          { k: "A", t: "Called", tr: "Được gọi" },
+          { k: "B", t: "Ordered", tr: "Đã đặt / gọi món" },
+          { k: "C", t: "Booked", tr: "Đã đặt trước" },
+        ],
+        ans: "B",
+        exp: "Gọi món ăn trong nhà hàng/quán ăn dùng động từ 'order' ('I ordered...').",
+      },
+      {
+        id: 40,
+        cat: "vocab",
+        q: "Would it be possible to have a lower…….if I stay for three nights?",
+        trans: "Nếu tôi ở ba đêm, liệu có thể được mức giá thấp hơn không?",
+        opts: [
+          { k: "A", t: "Price", tr: "Giá" },
+          { k: "B", t: "Bill", tr: "Hóa đơn" },
+          { k: "C", t: "Tax", tr: "Thuế" },
+        ],
+        ans: "A",
+        exp: "'A lower price' nghĩa là mức giá thấp hơn khi lưu trú nhiều đêm.",
+      },
+      {
+        id: 41,
+        cat: "vocab",
+        q: "Could you please let me know when we……. Hanoi Capital?",
+        trans: "Bạn có thể cho tôi biết khi nào chúng ta đến thủ đô Hà Nội không?",
+        opts: [
+          { k: "A", t: "Touch", tr: "Chạm" },
+          { k: "B", t: "Catch", tr: "Bắt / đón" },
+          { k: "C", t: "Reach", tr: "Đến / đạt tới" },
+        ],
+        ans: "C",
+        exp: "'Reach + địa điểm' nghĩa là đến/tới một nơi nào đó.",
+      },
+      {
+        id: 42,
+        cat: "vocab",
+        q: "Do I need to make a ……in advance?",
+        trans: "Tôi có cần đặt chỗ trước không?",
+        opts: [
+          { k: "A", t: "Recommendation", tr: "Lời khuyên / sự giới thiệu" },
+          { k: "B", t: "Book", tr: "Đặt (chỗ/vé)" },
+          { k: "C", t: "Reservation", tr: "Sự đặt chỗ" },
+        ],
+        ans: "C",
+        exp: "Cụm từ 'make a reservation (in advance)' nghĩa là đặt chỗ (trước).",
+      },
+      {
+        id: 43,
+        cat: "vocab",
+        q: "…. .is the most famous historical spot in Thanh Hoa city?",
+        trans: "Địa điểm lịch sử nổi tiếng nhất ở thành phố Thanh Hóa là gì?",
+        opts: [
+          { k: "A", t: "What", tr: "Cái gì" },
+          { k: "B", t: "When", tr: "Khi nào" },
+          { k: "C", t: "Who", tr: "Ai" },
+        ],
+        ans: "A",
+        exp: "Hỏi về sự vật/địa điểm ('historical spot') dùng đại từ nghi vấn 'What'.",
+      },
+      {
+        id: 44,
+        cat: "vocab",
+        q: "How much does it …… to take the city sightseeing bus tour?",
+        trans: "Đi xe buýt tham quan thành phố tốn bao nhiêu tiền?",
+        opts: [
+          { k: "A", t: "Money", tr: "Tiền" },
+          { k: "B", t: "Cost", tr: "Chi phí" },
+          { k: "C", t: "Price", tr: "Giá" },
+        ],
+        ans: "B",
+        exp: "Cấu trúc 'How much does it cost to + V...?' dùng để hỏi chi phí thực hiện một hoạt động.",
+      },
+      {
+        id: 45,
+        cat: "vocab",
+        q: "If I get….the bus, can I get back on another one with the same ticket?",
+        trans: "Nếu xuống xe buýt, tôi có thể lên một chuyến khác bằng cùng vé không?",
+        opts: [
+          { k: "A", t: "Up", tr: "Lên" },
+          { k: "B", t: "With", tr: "Với" },
+          { k: "C", t: "Off", tr: "Tắt / rời khỏi" },
+        ],
+        ans: "C",
+        exp: "'Get off the bus' nghĩa là xuống xe buýt (trái nghĩa với 'get on' là lên xe).",
+      },
+      {
+        id: 46,
+        cat: "vocab",
+        q: "What time are you………to leave?",
+        trans: "Bạn dự định rời đi lúc mấy giờ?",
+        opts: [
+          { k: "A", t: "Planned", tr: "Đã lên kế hoạch" },
+          { k: "B", t: "Planning", tr: "Đang lên kế hoạch" },
+          { k: "C", t: "Plan", tr: "Kế hoạch" },
+        ],
+        ans: "B",
+        exp: "Câu hỏi dùng thì hiện tại tiếp diễn 'are you + V-ing' nên chọn 'planning'.",
+      },
+      {
+        id: 47,
+        cat: "vocab",
+        q: "Please notice that, during take-off and landing your seat has to be in the…… position",
+        trans: "Khi máy bay cất cánh và hạ cánh, ghế của bạn phải ở vị trí dựng thẳng.",
+        opts: [
+          { k: "A", t: "Left", tr: "Bên trái" },
+          { k: "B", t: "Right", tr: "Bên phải" },
+          { k: "C", t: "Upright", tr: "Thẳng đứng" },
+        ],
+        ans: "C",
+        exp: "'In the upright position' là vị trí thẳng đứng của lưng ghế.",
+      },
+      {
+        id: 48,
+        cat: "vocab",
+        q: "Excuse me! What’s the easiest way to…to Pu Luong Nature Reserve from here?",
+        trans: "Xin lỗi! Cách dễ nhất để đến Khu bảo tồn thiên nhiên Pù Luông từ đây là gì?",
+        opts: [
+          { k: "A", t: "Fly", tr: "Bay" },
+          { k: "B", t: "Get", tr: "Nhận / lấy" },
+          { k: "C", t: "Come", tr: "Đến" },
+        ],
+        ans: "B",
+        exp: "'Get to + địa điểm' nghĩa là đi đến đâu.",
+      },
+      {
+        id: 49,
+        cat: "vocab",
+        q: "In a short while, we will be….. at Noi Bai Airport.",
+        trans: "Chúng ta sẽ hạ cánh tại sân bay Nội Bài trong ít phút nữa.",
+        opts: [
+          { k: "A", t: "Land", tr: "Hạ cánh" },
+          { k: "B", t: "To land", tr: "Hạ cánh" },
+          { k: "C", t: "Landing", tr: "Hạ cánh" },
+        ],
+        ans: "C",
+        exp: "Sau 'will be' trong ngữ cảnh sắp diễn ra ('In a short while') dùng dạng V-ing ('landing').",
+      },
+      {
+        id: 50,
+        cat: "vocab",
+        q: "We are sorry to ….. you that due to current weather conditions in Singapore, it is necessary for us to divert our flight to Bangkok Airport.",
+        trans: "Chúng tôi rất tiếc phải thông báo rằng do thời tiết ở Singapore, chuyến bay buộc phải chuyển hướng đến sân bay Bangkok.",
+        opts: [
+          { k: "A", t: "Introduce", tr: "Giới thiệu" },
+          { k: "B", t: "Talk", tr: "Nói chuyện" },
+          { k: "C", t: "Inform", tr: "Thông báo" },
+        ],
+        ans: "C",
+        exp: "Cấu trúc 'inform somebody that...' nghĩa là thông báo cho ai biết điều gì.",
+      },
+      {
+        id: 51,
+        cat: "vocab",
+        q: "I’d like to book ticket in advance …… December.",
+        trans: "Tôi muốn đặt vé trước vào tháng 12.",
+        opts: [
+          { k: "A", t: "At", tr: "Tại" },
+          { k: "B", t: "In", tr: "Trong / ở trong" },
+          { k: "C", t: "On", tr: "Trên" },
+        ],
+        ans: "B",
+        exp: "Trước tên tháng ('December') dùng giới từ 'in'.",
+      },
+      {
+        id: 52,
+        cat: "vocab",
+        q: "I would like to reserve a double room for three nights starting …… next Monday.",
+        trans: "Tôi muốn đặt phòng đôi trong ba đêm, bắt đầu từ thứ Hai tuần tới.",
+        opts: [
+          { k: "A", t: "On", tr: "Trên" },
+          { k: "B", t: "At", tr: "Tại" },
+          { k: "C", t: "In", tr: "Trong / ở trong" },
+        ],
+        ans: "A",
+        exp: "Trước ngày trong tuần ('Monday') dùng giới từ 'on'.",
+      },
+      {
+        id: 53,
+        cat: "vocab",
+        q: "As you board the plane, show your……… to the flight attendant at the door.",
+        trans: "Khi lên máy bay, hãy xuất trình thẻ lên máy bay cho tiếp viên ở cửa.",
+        opts: [
+          { k: "A", t: "Boarding pass", tr: "Thẻ lên máy bay" },
+          { k: "B", t: "Visa", tr: "Thị thực" },
+          { k: "C", t: "Passport", tr: "Hộ chiếu" },
+        ],
+        ans: "A",
+        exp: "Khi bước lên máy bay ('board the plane'), hành khách xuất trình thẻ lên máy bay ('boarding pass').",
+      },
+      {
+        id: 54,
+        cat: "vocab",
+        q: "I’m sorry, I do not have a record of your reservation. Do you have a…..?",
+        trans: "Tôi xin lỗi, tôi không có thông tin đặt chỗ của bạn. Bạn có giấy xác nhận không?",
+        opts: [
+          { k: "A", t: "Confirmation", tr: "Sự xác nhận" },
+          { k: "B", t: "Booking", tr: "Việc đặt chỗ" },
+          { k: "C", t: "Bill", tr: "Hóa đơn" },
+        ],
+        ans: "A",
+        exp: "Khi không tìm thấy hồ sơ đặt chỗ, nhân viên hỏi giấy/mã xác nhận ('confirmation').",
+      },
+      {
+        id: 55,
+        cat: "vocab",
+        q: "What kind of sites are you………in? Modern attractions or historical sites?",
+        trans: "Bạn quan tâm đến loại địa điểm nào: điểm tham quan hiện đại hay di tích lịch sử?",
+        opts: [
+          { k: "A", t: "Interesting", tr: "Thú vị" },
+          { k: "B", t: "Interested", tr: "Quan tâm / hứng thú" },
+          { k: "C", t: "Interest", tr: "Sự quan tâm" },
+        ],
+        ans: "B",
+        exp: "Cấu trúc 'be interested in + danh từ/V-ing' nghĩa là quan tâm/thích thú với điều gì.",
+      },
+      {
+        id: 56,
+        cat: "vocab",
+        q: "We leave for Hai Hoa beach…… 8 a.m. and get back to Thanh Hoa City at four in the afternoon.",
+        trans: "Chúng ta khởi hành đi biển Hải Hòa lúc 8 giờ sáng và trở về thành phố Thanh Hóa lúc 4 giờ chiều.",
+        opts: [
+          { k: "A", t: "At", tr: "Tại" },
+          { k: "B", t: "On", tr: "Trên" },
+          { k: "C", t: "In", tr: "Trong / ở trong" },
+        ],
+        ans: "A",
+        exp: "Trước giờ cụ thể ('8 a.m.') dùng giới từ 'at'.",
+      },
+      {
+        id: 57,
+        cat: "vocab",
+        q: "Feel…… to ask your guide for recommendations on things to see and do after the tour.",
+        trans: "Cứ thoải mái hỏi hướng dẫn viên về những địa điểm nên tham quan và hoạt động nên làm sau chuyến đi.",
+        opts: [
+          { k: "A", t: "Normal", tr: "Bình thường" },
+          { k: "B", t: "Sad", tr: "Buồn" },
+          { k: "C", t: "Free", tr: "Miễn phí / rảnh" },
+        ],
+        ans: "C",
+        exp: "'Feel free to + V' nghĩa là cứ tự nhiên / cứ thoải mái làm gì.",
+      },
+      {
+        id: 58,
+        cat: "vocab",
+        q: "I’d…… to go on a one-day excursion. Are there any tours that you can recommend?",
+        trans: "Tôi muốn tham gia chuyến tham quan một ngày. Bạn có thể giới thiệu tour nào không?",
+        opts: [
+          { k: "A", t: "Like", tr: "Thích" },
+          { k: "B", t: "Would like", tr: "Muốn" },
+          { k: "C", t: "Would", tr: "Sẽ" },
+        ],
+        ans: "A",
+        exp: "'I'd' đã viết tắt của 'I would', nên ta chọn 'like' để tạo thành 'I'd like to...'.",
+      },
+      {
+        id: 59,
+        cat: "vocab",
+        q: "We’ll pick you up at 8 a.m. tomorrow. Just be sure to be waiting……us outside the hotel.",
+        trans: "Ngày mai chúng tôi sẽ đón bạn lúc 8 giờ. Hãy đợi chúng tôi bên ngoài khách sạn.",
+        opts: [
+          { k: "A", t: "At", tr: "Tại" },
+          { k: "B", t: "For", tr: "Cho" },
+          { k: "C", t: "With", tr: "Với" },
+        ],
+        ans: "B",
+        exp: "'Wait for somebody' nghĩa là chờ đợi ai đó.",
+      },
+      {
+        id: 60,
+        cat: "vocab",
+        q: "What can I…… to see during the tour?",
+        trans: "Tôi có thể mong đợi được nhìn thấy gì trong chuyến tham quan?",
+        opts: [
+          { k: "A", t: "Should", tr: "Nên" },
+          { k: "B", t: "Has", tr: "Có" },
+          { k: "C", t: "Expect", tr: "Mong đợi" },
+        ],
+        ans: "C",
+        exp: "'Expect to see' nghĩa là mong đợi được thấy/tham quan.",
+      },
+      {
+        id: 61,
+        cat: "vocab",
+        q: "We will start……lunch in twenty minutes.",
+        trans: "Chúng tôi sẽ bắt đầu phục vụ bữa trưa trong 20 phút nữa.",
+        opts: [
+          { k: "A", t: "Serve", tr: "Phục vụ" },
+          { k: "B", t: "Serving", tr: "Đang phục vụ" },
+          { k: "C", t: "Served", tr: "Đã được phục vụ" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn trong tài liệu gốc là C ('Served').",
+        note: "Chú thích ngữ pháp: Trong tiếng Anh chuẩn, sau 'start' thường dùng V-ing ('serving') hoặc to-V ('to serve'), nhưng đáp án khóa của đề là C.",
+      },
+      {
+        id: 62,
+        cat: "vocab",
+        q: "Excuse me. I want to go to Da Lat. Can you tell me which train I should take and where I should….?",
+        trans: "Tôi muốn đi Đà Lạt. Bạn có thể cho biết nên đi tàu nào và xuống ở đâu không?",
+        opts: [
+          { k: "A", t: "Get of", tr: "Cụm từ sai chính tả trong đề; có thể là “get off”" },
+          { k: "B", t: "Get off", tr: "Xuống (xe/máy bay)" },
+          { k: "C", t: "Get on", tr: "Lên (xe/máy bay)" },
+        ],
+        ans: "B",
+        exp: "'Get off' nghĩa là xuống tàu/xe tại điểm đến.",
+        note: "Chú thích đề gốc: Phương án A viết sai chính tả thành 'Get of'.",
+      },
+      {
+        id: 63,
+        cat: "vocab",
+        q: "Do you have a passport or another piece of ……………?",
+        trans: "Bạn có hộ chiếu hoặc giấy tờ tùy thân nào khác không?",
+        opts: [
+          { k: "A", t: "Identification", tr: "Giấy tờ nhận dạng" },
+          { k: "B", t: "Food", tr: "Thức ăn" },
+          { k: "C", t: "Money", tr: "Tiền" },
+        ],
+        ans: "A",
+        exp: "'A piece of identification' là giấy tờ nhận dạng/tùy thân cùng loại với hộ chiếu.",
+      },
+      {
+        id: 64,
+        cat: "vocab",
+        q: "Some hotels do not………. credit card.",
+        trans: "Một số khách sạn không chấp nhận thẻ tín dụng.",
+        opts: [
+          { k: "A", t: "Enjoy", tr: "Thưởng thức / tận hưởng" },
+          { k: "B", t: "Invite", tr: "Mời" },
+          { k: "C", t: "Accept", tr: "Chấp nhận" },
+        ],
+        ans: "C",
+        exp: "'Accept credit cards' nghĩa là chấp nhận thanh toán bằng thẻ tín dụng.",
+      },
+      {
+        id: 65,
+        cat: "vocab",
+        q: "May I see your passport so I can get your…………, please?",
+        trans: "Tôi có thể xem hộ chiếu để lấy thông tin của bạn được không?",
+        opts: [
+          { k: "A", t: "Phone number", tr: "Số điện thoại" },
+          { k: "B", t: "Information", tr: "Thông tin" },
+          { k: "C", t: "Bill", tr: "Hóa đơn" },
+        ],
+        ans: "B",
+        exp: "Hộ chiếu dùng để lấy/ghi nhận thông tin cá nhân ('information') của khách.",
+      },
+      {
+        id: 66,
+        cat: "vocab",
+        q: "…. is a social, cultural and economic phenomenon which entails the movement of people to countries or places outside their usual environment for personal or business/professional purposes.",
+        trans: "Du lịch là hiện tượng xã hội, văn hóa và kinh tế liên quan đến việc con người di chuyển ra khỏi môi trường sống thường ngày vì mục đích cá nhân hoặc công việc.",
+        opts: [
+          { k: "A", t: "Tourism", tr: "Ngành du lịch" },
+          { k: "B", t: "Tour guide", tr: "Hướng dẫn viên du lịch" },
+          { k: "C", t: "Tourist", tr: "Khách du lịch" },
+        ],
+        ans: "A",
+        exp: "Đây là khái niệm chuẩn của UNWTO về ngành du lịch ('Tourism').",
+      },
+      {
+        id: 67,
+        cat: "vocab",
+        q: "…… is defined as a place for tourists to visit and stay. It could be a country, state, region or city – usually due to its cultural or natural values.",
+        trans: "Điểm đến du lịch là nơi du khách đến tham quan và lưu trú, có thể là quốc gia, bang, vùng hoặc thành phố, thường vì giá trị văn hóa hay thiên nhiên.",
+        opts: [
+          { k: "A", t: "Tour guide", tr: "Hướng dẫn viên du lịch" },
+          { k: "B", t: "Tourist destination", tr: "Điểm đến du lịch" },
+          { k: "C", t: "Tour", tr: "Chuyến tham quan / tour" },
+        ],
+        ans: "B",
+        exp: "Nơi du khách đến tham quan và lưu trú (quốc gia, vùng, thành phố...) là điểm đến du lịch ('Tourist destination').",
+      },
+      {
+        id: 68,
+        cat: "vocab",
+        q: "…… is now defined as “responsible travel to natural areas that conserves the environment, sustains the well-being of the local people, and involves interpretation and education” (TIES, 2015). Education is meant to be inclusive of both staff and guests.",
+        trans: "Du lịch sinh thái là hình thức du lịch có trách nhiệm đến các khu vực tự nhiên, bảo tồn môi trường, hỗ trợ đời sống người dân địa phương và kết hợp diễn giải, giáo dục.",
+        opts: [
+          { k: "A", t: "Ecotourism", tr: "Du lịch sinh thái" },
+          { k: "B", t: "Natural Reserve", tr: "Khu bảo tồn thiên nhiên" },
+          { k: "C", t: "Eco-system", tr: "Hệ sinh thái" },
+        ],
+        ans: "A",
+        exp: "Định nghĩa chuẩn của Hiệp hội Du lịch Sinh thái Quốc tế (TIES, 2015) dành cho du lịch sinh thái ('Ecotourism').",
+      },
+      {
+        id: 69,
+        cat: "vocab",
+        q: "…… refers to activities of a visitor within their country of residence and outside of their home (e.g. a Vietnamese visiting other parts of Vietnam).",
+        trans: "Du lịch nội địa là hoạt động của du khách trong chính quốc gia cư trú, nhưng ngoài nơi ở thường xuyên.",
+        opts: [
+          { k: "A", t: "Domestic tourism", tr: "Du lịch nội địa" },
+          { k: "B", t: "Inbound tourism", tr: "Du lịch inbound (khách quốc tế đến)" },
+          { k: "C", t: "Outbound tourism", tr: "Du lịch outbound (khách trong nước ra nước ngoài)" },
+        ],
+        ans: "A",
+        exp: "Hoạt động du lịch bên trong chính quốc gia cư trú của người đi là du lịch nội địa ('Domestic tourism').",
+      },
+      {
+        id: 70,
+        cat: "vocab",
+        q: "Inbound tourism refers to the activities of a visitor from outside of country of residence (e.g. an American visitor visiting Vietnam).",
+        trans: "Du lịch inbound là hoạt động của du khách đến từ bên ngoài quốc gia cư trú của họ, ví dụ người Mỹ đến Việt Nam.",
+        opts: [
+          { k: "A", t: "Outbound tourism", tr: "Du lịch outbound (khách trong nước ra nước ngoài)" },
+          { k: "B", t: "Inbound tourism", tr: "Du lịch inbound (khách quốc tế đến)" },
+          { k: "C", t: "Domestic tourism.", tr: "Du lịch nội địa" },
+        ],
+        ans: "B",
+        exp: "Du khách từ nước ngoài vào thăm quốc gia sở tại thuộc loại hình du lịch inbound ('Inbound tourism').",
+      },
+      {
+        id: 71,
+        cat: "dialogue",
+        q: "Travel Agent: When would you like to return? Guest: …………………",
+        trans: "Đại lý du lịch hỏi: Khi nào bạn muốn quay về? Khách trả lời: Tôi muốn…",
+        opts: [
+          { k: "A", t: "My flight will leave tomorrow leave on March 10th", tr: "Chuyến bay của tôi sẽ khởi hành vào ngày mai / khởi hành vào ngày 10 tháng 3" },
+          { k: "B", t: "I’d like to book a return ticket", tr: "Tôi muốn đặt một vé khứ hồi" },
+          { k: "C", t: "I’d like to", tr: "Tôi muốn…" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn ghi trong tài liệu là C ('I'd like to').",
+        note: "Chú thích đề gốc: Các phương án ở câu này bị lỗi/chưa hoàn chỉnh trong tài liệu nguồn.",
+      },
+      {
+        id: 72,
+        cat: "dialogue",
+        q: "Guest: Does the tour price cover accommodation? Travel Agent: ………………………",
+        trans: "Khách hỏi: Giá tour có bao gồm chỗ ở không? Đại lý du lịch trả lời: Chi phí lưu trú đã được bao gồm trong giá",
+        opts: [
+          { k: "A", t: "Accommodation is included in the price", tr: "Chi phí lưu trú đã được bao gồm trong giá" },
+          { k: "B", t: "Accommodation is a five stars hotel", tr: "Chỗ lưu trú là một khách sạn năm sao" },
+          { k: "C", t: "You can reserve a double room in hotel", tr: "Bạn có thể đặt một phòng đôi ở khách sạn" },
+        ],
+        ans: "A",
+        exp: "Trả lời trực tiếp cho câu hỏi giá tour có bao gồm chỗ ở ('cover accommodation') hay không.",
+      },
+      {
+        id: 73,
+        cat: "dialogue",
+        q: "Guest: Do I need a visa to travel to Switzerland? Travel Agent: …………………",
+        trans: "Khách hỏi: Tôi có cần visa để đi Thụy Sĩ không? Đại lý du lịch trả lời: Bạn có thể ở Thụy Sĩ 90 ngày mà không cần thị thực",
+        opts: [
+          { k: "A", t: "Visa is include in your passport", tr: "Thị thực được bao gồm trong hộ chiếu" },
+          { k: "B", t: "No, I don’t", tr: "Không, tôi không…" },
+          { k: "C", t: "You can stay in Switzerland for 90 days without a visa", tr: "Bạn có thể ở Thụy Sĩ 90 ngày mà không cần thị thực" },
+        ],
+        ans: "C",
+        exp: "Đáp án C cung cấp thông tin chính xác về thời gian lưu trú miễn visa tại Thụy Sĩ.",
+      },
+      {
+        id: 74,
+        cat: "dialogue",
+        q: "Guest: I would like to change to an afternoon flight. Ground Staff: …………………",
+        trans: "Khách muốn đổi sang chuyến bay buổi chiều. Nhân viên mặt đất trả lời: Tôi e rằng tất cả các chuyến bay buổi chiều của chúng tôi đã kín chỗ",
+        opts: [
+          { k: "A", t: "Have you ever booked any afternoon flight?", tr: "Bạn đã từng đặt chuyến bay buổi chiều chưa?" },
+          { k: "B", t: "You should check your flight schedule at least two hours before departure", tr: "Bạn nên kiểm tra lịch bay ít nhất hai giờ trước giờ khởi hành" },
+          { k: "C", t: "I’m afraid all of our afternoon flights are fully booked", tr: "Tôi e rằng tất cả các chuyến bay buổi chiều của chúng tôi đã kín chỗ" },
+        ],
+        ans: "C",
+        exp: "Nhân viên thông báo lịch sự rằng các chuyến bay buổi chiều đã kín chỗ ('fully booked').",
+      },
+      {
+        id: 75,
+        cat: "dialogue",
+        q: "Guest: I’d like to reconfirm my flight, please. Ground Staff: ………………………",
+        trans: "Khách muốn xác nhận lại chuyến bay. Nhân viên mặt đất trả lời: Xin vui lòng cho biết số hiệu chuyến bay của bạn?",
+        opts: [
+          { k: "A", t: "Sorry, we don’t have any later flight.", tr: "Xin lỗi, chúng tôi không còn chuyến bay nào muộn hơn" },
+          { k: "B", t: "Your flight will departure at terminal 1.", tr: "Chuyến bay của bạn sẽ khởi hành tại nhà ga số 1" },
+          { k: "C", t: "What’s your flight number, please?", tr: "Xin vui lòng cho biết số hiệu chuyến bay của bạn?" },
+        ],
+        ans: "C",
+        exp: "Để tra cứu và xác nhận lại chuyến bay ('reconfirm'), nhân viên cần hỏi số hiệu chuyến bay ('flight number').",
+      },
+      {
+        id: 76,
+        cat: "dialogue",
+        q: "Ground Staff: Sorry. All flights have been canceled due to weather conditions. Guest: ……………………",
+        trans: "Nhân viên mặt đất: Tất cả chuyến bay đã bị hủy do thời tiết. Khách trả lời: Có chuyến bay nào khác mà tôi có thể đi không?",
+        opts: [
+          { k: "A", t: "I’d like to take that flight, if it’s possible", tr: "Tôi muốn đi chuyến bay đó nếu có thể" },
+          { k: "B", t: "Is there another flight that can I take?", tr: "Có chuyến bay nào khác mà tôi có thể đi không?" },
+          { k: "C", t: "Is there any seat available on that flight?", tr: "Chuyến bay đó còn ghế trống không?" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn trong tài liệu là B.",
+        note: "Chú thích đề gốc: Câu hỏi ở phương án B có lỗi đảo ngữ/trật tự từ ('that can I take').",
+      },
+      {
+        id: 77,
+        cat: "dialogue",
+        q: "Guest: How long does it take to get to the airport? Ground Staff: ………………………",
+        trans: "Khách hỏi: Mất bao lâu để đến sân bay? Nhân viên trả lời: Mất khoảng một giờ để đến đó",
+        opts: [
+          { k: "A", t: "It’s about 30 kilometers", tr: "Khoảng 30 ki-lô-mét" },
+          { k: "B", t: "It takes about an hour to get there", tr: "Mất khoảng một giờ để đến đó" },
+          { k: "C", t: "I will pick up you at 5 a.m. tomorrow morning", tr: "Tôi sẽ đón bạn lúc 5 giờ sáng mai" },
+        ],
+        ans: "B",
+        exp: "Hỏi 'How long does it take...?' hỏi khoảng thời gian, trả lời bằng 'It takes about an hour to get there'.",
+      },
+      {
+        id: 78,
+        cat: "dialogue",
+        q: "Guest: I’m looking for the Vietnam Airlines check-in counter. Ground Staff: ………………………",
+        trans: "Khách đang tìm quầy làm thủ tục của Vietnam Airlines. Nhân viên mặt đất trả lời: Các quầy đó nằm từ quầy số L11 đến L20",
+        opts: [
+          { k: "A", t: "There are counters for tour group and for independent travelers", tr: "Có quầy dành cho đoàn khách du lịch và quầy dành cho khách đi tự túc" },
+          { k: "B", t: "Vietnam Airlines is always on time", tr: "Vietnam Airlines luôn đúng giờ" },
+          { k: "C", t: "They are from counter number L11 to L20", tr: "Các quầy đó nằm từ quầy số L11 đến L20" },
+        ],
+        ans: "C",
+        exp: "Khách tìm vị trí quầy check-in, nhân viên chỉ rõ dãy số quầy từ L11 đến L20.",
+      },
+      {
+        id: 79,
+        cat: "dialogue",
+        q: "Guest: Is there any aisle seats available? Ground Staff: ………………………",
+        trans: "Khách hỏi: Còn ghế cạnh lối đi không? Nhân viên trả lời: Xin lỗi, không còn chỗ nào nữa",
+        opts: [
+          { k: "A", t: "Sorry, window seats are full.", tr: "Xin lỗi, ghế cạnh cửa sổ đã hết" },
+          { k: "B", t: "Which one would you like, aisle seats or window seats?", tr: "Bạn muốn ghế cạnh lối đi hay ghế cạnh cửa sổ?" },
+          { k: "C", t: "Sorry, there is no more left.", tr: "Xin lỗi, không còn chỗ nào nữa" },
+        ],
+        ans: "C",
+        exp: "Trả lời trực tiếp câu hỏi còn ghế trống không bằng thông báo hết chỗ.",
+      },
+      {
+        id: 80,
+        cat: "dialogue",
+        q: "Guest: May I use my miles to upgrade to business class seats? Ground Staff: ………………………",
+        trans: "Khách hỏi có thể dùng dặm bay để nâng hạng lên thương gia không. Nhân viên mặt đất trả lời: Bạn cần trả thêm 500 đô la",
+        opts: [
+          { k: "A", t: "You need to pay an extra $500", tr: "Bạn cần trả thêm 500 đô la" },
+          { k: "B", t: "Business class seats are very expensive", tr: "Ghế hạng thương gia rất đắt" },
+          { k: "C", t: "We have available business and economy class seats today", tr: "Hôm nay chúng tôi còn ghế hạng thương gia và hạng phổ thông" },
+        ],
+        ans: "A",
+        exp: "Đáp án A nêu rõ chi phí/yêu cầu nâng hạng ('You need to pay an extra $500').",
+      },
+      {
+        id: 81,
+        cat: "dialogue",
+        q: "Tourist: Where’s the ticket booth? Tourist Information: …………………",
+        trans: "Du khách hỏi: Quầy bán vé ở đâu? Nhân viên thông tin trả lời: Nó ở ngay cạnh lối vào",
+        opts: [
+          { k: "A", t: "It’s just next to the entrance", tr: "Nó ở ngay cạnh lối vào" },
+          { k: "B", t: "On the left hand side there is a national park", tr: "Ở phía bên trái có một công viên quốc gia" },
+          { k: "C", t: "It has gone", tr: "Nó đã đi / đã biến mất" },
+        ],
+        ans: "A",
+        exp: "Câu hỏi 'Where's...' chỉ vị trí, trả lời bằng 'It's just next to the entrance'.",
+      },
+      {
+        id: 82,
+        cat: "dialogue",
+        q: "Tourist: I’d like to buy two student tickets? Tourist Information: …………………",
+        trans: "Du khách muốn mua hai vé học sinh/sinh viên. Nhân viên thông tin trả lời: Tôi có thể xem thẻ sinh viên của bạn được không?",
+        opts: [
+          { k: "A", t: "An adult ticket is $20, and senior citizens get a 10% discount", tr: "Vé người lớn giá 20 đô la, người cao tuổi được giảm giá 10%" },
+          { k: "B", t: "May I please see your student ID card?", tr: "Tôi có thể xem thẻ sinh viên của bạn được không?" },
+          { k: "C", t: "Where is your passport please?", tr: "Xin hỏi hộ chiếu của bạn đâu?" },
+        ],
+        ans: "B",
+        exp: "Khi mua vé sinh viên/học sinh, nhân viên kiểm tra thẻ sinh viên ('student ID card').",
+      },
+      {
+        id: 83,
+        cat: "dialogue",
+        q: "Tourist: What time will the bus arrive in Thanh Hoa City Tourist Information: …………………",
+        trans: "Du khách hỏi: Khi nào xe buýt đến thành phố Thanh Hóa? Nhân viên trả lời: Trong 30 phút nữa",
+        opts: [
+          { k: "A", t: "What’s the time?", tr: "Mấy giờ rồi?" },
+          { k: "B", t: "In 30 minutes", tr: "Trong 30 phút nữa" },
+          { k: "C", t: "What are you looking for?", tr: "Bạn đang tìm gì?" },
+        ],
+        ans: "B",
+        exp: "Câu trả lời 'In 30 minutes' cho biết thời gian xe sẽ tới nơi.",
+      },
+      {
+        id: 84,
+        cat: "dialogue",
+        q: "Tourist: ………………… Tourist Information: We have long day tours, a-day tours, package tours, and tours for independent travelers.",
+        trans: "Du khách hỏi: Bạn có những loại tour nào? Nhân viên thông tin giới thiệu các loại tour dài ngày, một ngày, trọn gói và dành cho khách đi tự túc.",
+        opts: [
+          { k: "A", t: "What kinds of tour do you have?", tr: "Các bạn có những loại tour nào?" },
+          { k: "B", t: "How many tours do you have?", tr: "Các bạn có bao nhiêu tour?" },
+          { k: "C", t: "What can I expect to see during the tour?", tr: "Tôi có thể mong đợi được tham quan những gì trong chuyến đi?" },
+        ],
+        ans: "A",
+        exp: "Phần trả lời nêu ra nhiều loại hình tour khác nhau, tương ứng với câu hỏi 'What kinds of tour do you have?'.",
+      },
+      {
+        id: 85,
+        cat: "dialogue",
+        q: "Tourist: Excuse me. Is there a minimum age to enter the casino? Tour Guide: …………………",
+        trans: "Du khách hỏi: Có quy định độ tuổi tối thiểu để vào sòng bạc không? Hướng dẫn viên trả lời: Bạn phải từ 18 tuổi trở lên",
+        opts: [
+          { k: "A", t: "Anyone is allowed", tr: "Bất kỳ ai cũng được phép" },
+          { k: "B", t: "You must be 18 or over", tr: "Bạn phải từ 18 tuổi trở lên" },
+          { k: "C", t: "Children had better go with their parents", tr: "Trẻ em tốt hơn nên đi cùng cha mẹ" },
+        ],
+        ans: "B",
+        exp: "Độ tuổi tối thiểu vào casino thường là từ 18 tuổi trở lên ('18 or over').",
+      },
+      {
+        id: 86,
+        cat: "dialogue",
+        q: "Tourist: ................... Tour Guide: May Bar on Main street is a really cool jazz band with dancing.",
+        trans: "Du khách hỏi nơi tốt nhất để đi nhảy múa quanh đây ở đâu. Hướng dẫn viên giới thiệu một ban nhạc jazz ở phố Main.",
+        opts: [
+          { k: "A", t: "Where is the best place to go dancing around here?", tr: "Địa điểm tốt nhất để đi khiêu vũ quanh đây ở đâu?" },
+          { k: "B", t: "What kinds of music do they play?", tr: "Họ chơi những thể loại nhạc nào?" },
+          { k: "C", t: "Do you know where we can see some interesting shows?", tr: "Bạn có biết chúng ta có thể xem những buổi biểu diễn thú vị ở đâu không?" },
+        ],
+        ans: "A",
+        exp: "Hướng dẫn viên gợi ý một địa điểm ('May Bar on Main street') có nhạc và khiêu vũ, khớp với câu hỏi ở A.",
+      },
+      {
+        id: 87,
+        cat: "dialogue",
+        q: "Tourist: Could you please circle some must-see attractions of the city on my map? Tour Guide: .........",
+        trans: "Du khách nhờ hướng dẫn viên khoanh những điểm tham quan nhất định phải xem trên bản đồ. Hướng dẫn viên trả lời: Chắc chắn rồi. Chúng ở đây, đây và đây.",
+        opts: [
+          { k: "A", t: "Yes, they are the best-know landmark of the city here", tr: "Đúng vậy, chúng là những địa danh nổi tiếng nhất của thành phố này" },
+          { k: "B", t: "Sure. They're here, here, and here", tr: "Chắc chắn rồi. Chúng ở đây, đây và đây" },
+          { k: "C", t: "Yes, Fansipan Mountain is a part of our adventure tour", tr: "Đúng vậy, núi Fansipan là một phần trong tour khám phá của chúng tôi" },
+        ],
+        ans: "B",
+        exp: "Khi khoanh và chỉ trực tiếp các điểm trên bản đồ cho khách, câu trả lời tự nhiên nhất là 'Sure. They're here, here, and here'.",
+      },
+      {
+        id: 88,
+        cat: "dialogue",
+        q: "Tourist: ...........................? Tour Guide: No, all of our exhibits must be carefully protected, so photography is not permitted",
+        trans: "Du khách hỏi có thể chụp ảnh bên trong triển lãm không. Nhân viên trả lời rằng không được phép chụp ảnh.",
+        opts: [
+          { k: "A", t: "Excuse me. Can you please lend me your camera?", tr: "Xin lỗi, bạn có thể cho tôi mượn máy ảnh được không?" },
+          { k: "B", t: "Is there any picture at this exhibition?", tr: "Có bức tranh nào tại triển lãm này không?" },
+          { k: "C", t: "Can I take any picture inside?", tr: "Tôi có thể chụp ảnh bên trong không?" },
+        ],
+        ans: "C",
+        exp: "Câu trả lời cho biết không được chụp ảnh ('photography is not permitted'), phù hợp với câu hỏi 'Can I take any picture inside?'.",
+      },
+      {
+        id: 89,
+        cat: "dialogue",
+        q: "Tourist: How much should I tip the tour guide? Travel Agent: .....................",
+        trans: "Du khách hỏi nên tip cho hướng dẫn viên bao nhiêu. Đại lý du lịch trả lời: Tùy bạn quyết định.",
+        opts: [
+          { k: "A", t: "It's up to you", tr: "Tùy bạn" },
+          { k: "B", t: "Our guides are very professional", tr: "Các hướng dẫn viên của chúng tôi rất chuyên nghiệp" },
+          { k: "C", t: "The tour price is not included", tr: "Giá tour không được bao gồm" },
+        ],
+        ans: "A",
+        exp: "'It's up to you' nghĩa là tùy bạn / do bạn quyết định.",
+      },
+      {
+        id: 90,
+        cat: "dialogue",
+        q: "Guest: Is that a direct flight to Paris? Ground Staff: .............................",
+        trans: "Khách hỏi: Đây có phải chuyến bay thẳng đến Paris không? Nhân viên trả lời: Vâng. Đó là chuyến bay thẳng.",
+        opts: [
+          { k: "A", t: "Yes. It's a direct flight", tr: "Vâng. Đó là chuyến bay thẳng" },
+          { k: "B", t: "Yes, it's fine", tr: "Vâng, ổn cả" },
+          { k: "C", t: "No, it's none of my business", tr: "Không, đó không phải việc của tôi" },
+        ],
+        ans: "A",
+        exp: "Trả lời xác nhận trực tiếp câu hỏi về chuyến bay thẳng ('direct flight').",
+      },
+      {
+        id: 91,
+        cat: "dialogue",
+        q: "Guest: How many people will there be on the tour? Travel Agent: .................",
+        trans: "Khách hỏi: Có bao nhiêu người trong tour? Đại lý du lịch trả lời: Tour có tối đa 10 người",
+        opts: [
+          { k: "A", t: "The campus tour today is cancelled", tr: "Chuyến tham quan khuôn viên hôm nay bị hủy" },
+          { k: "B", t: "There's lot of tours", tr: "Có nhiều tour" },
+          { k: "C", t: "The tour takes a maximum of 10 people", tr: "Tour có tối đa 10 người" },
+        ],
+        ans: "C",
+        exp: "Câu hỏi về số lượng khách trong tour được trả lời bằng sức chứa tối đa của tour ('maximum of 10 people').",
+      },
+      {
+        id: 92,
+        cat: "dialogue",
+        q: "Guest: Do you still have room for the Friday tour? Travel Agent: .................",
+        trans: "Khách hỏi: Tour thứ Sáu còn chỗ không? Đại lý du lịch trả lời: Tôi e rằng hiện tại tour thứ Sáu đã kín chỗ.",
+        opts: [
+          { k: "A", t: "Yes, We have 2 available room on Monday", tr: "Vâng, chúng tôi còn 2 phòng vào thứ Hai" },
+          { k: "B", t: "No, it isn't", tr: "Không, không phải vậy" },
+          { k: "C", t: "I'm afraid the Friday tour is fully booked at the moment", tr: "Tôi e rằng hiện tại tour thứ Sáu đã kín chỗ" },
+        ],
+        ans: "C",
+        exp: "'Room' ở đây nghĩa là chỗ trống; 'fully booked' nghĩa là đã kín chỗ.",
+      },
+      {
+        id: 93,
+        cat: "dialogue",
+        q: "Guest: When does the Ninh Binh City tour leave? Travel Agent: .................",
+        trans: "Khách hỏi: Tour thành phố Ninh Bình khởi hành khi nào? Đại lý du lịch trả lời: Tour khởi hành lúc 7 giờ sáng",
+        opts: [
+          { k: "A", t: "It takes 2 hours by bus", tr: "Đi xe buýt mất 2 giờ" },
+          { k: "B", t: "The tour leaves at 7 a.m.", tr: "Tour khởi hành lúc 7 giờ sáng" },
+          { k: "C", t: "t is about 60km from here", tr: "Nó cách đây khoảng 60 km" },
+        ],
+        ans: "B",
+        exp: "Hỏi giờ khởi hành ('When does... leave?') trả lời bằng 'The tour leaves at 7 a.m.'.",
+        note: "Chú thích đề gốc: Phương án C viết thiếu chữ 'I' đầu câu ('t is about 60km...').",
+      },
+      {
+        id: 94,
+        cat: "dialogue",
+        q: "Guest: What time will the tour get back? Travel Agent: .................",
+        trans: "Khách hỏi: Mấy giờ tour quay về? Đại lý du lịch trả lời: Khoảng 7 giờ tối.",
+        opts: [
+          { k: "A", t: "Around 7 o'clock in the evening", tr: "Khoảng 7 giờ tối" },
+          { k: "B", t: "We'll have 15 minutes", tr: "Chúng ta sẽ có 15 phút" },
+          { k: "C", t: "We'll leave at 5 a.m.", tr: "Chúng ta sẽ khởi hành lúc 5 giờ sáng" },
+        ],
+        ans: "A",
+        exp: "Hỏi giờ quay về ('get back') trả lời bằng mốc thời gian 'Around 7 o'clock in the evening'.",
+      },
+      {
+        id: 95,
+        cat: "dialogue",
+        q: "Guest: Are meals included in the fee? Travel Agent: .................",
+        trans: "Khách hỏi: Phí tour có bao gồm bữa ăn không? Đại lý du lịch trả lời: Không. Bạn nên tự mang bữa trưa.",
+        opts: [
+          { k: "A", t: "I don't know", tr: "Tôi không biết" },
+          { k: "B", t: "I feel hungry", tr: "Tôi cảm thấy đói" },
+          { k: "C", t: "No. You should bring your own lunch", tr: "Không. Bạn nên tự mang bữa trưa" },
+        ],
+        ans: "C",
+        exp: "Đáp án C trả lời đúng trọng tâm câu hỏi bữa ăn có nằm trong phí tour hay không.",
+      },
+      {
+        id: 96,
+        cat: "dialogue",
+        q: "Guest: Will we have some free time at Thanh Hoa Museum? Travel Agent: .................",
+        trans: "Khách hỏi: Chúng tôi có thời gian tự do tại Bảo tàng Thanh Hóa không? Đại lý trả lời: Chúng ta sẽ có 10 phút tự do.",
+        opts: [
+          { k: "A", t: "We'll have 10 minutes of free time", tr: "Chúng ta sẽ có 10 phút tự do" },
+          { k: "B", t: "No. It's not free", tr: "Không. Nó không miễn phí" },
+          { k: "C", t: "Sure. It's free", tr: "Chắc chắn rồi. Nó miễn phí" },
+        ],
+        ans: "A",
+        exp: "'Free time' là thời gian tự do tham quan; đáp án A trả lời đúng thời lượng tự do.",
+      },
+      {
+        id: 97,
+        cat: "dialogue",
+        q: "Guest: Excuse me. Where's the entrance? Travel Agent: .................",
+        trans: "Khách hỏi: Xin lỗi, lối vào ở đâu? Nhân viên trả lời: Nó ở ngay góc đường gần đây.",
+        opts: [
+          { k: "A", t: "That's fine", tr: "Không sao đâu" },
+          { k: "B", t: "It's just around the corner", tr: "Nó ở ngay góc đường gần đây" },
+          { k: "C", t: "It on the map", tr: "Nó ở trên bản đồ" },
+        ],
+        ans: "B",
+        exp: "'Just around the corner' nghĩa là ngay gần đây, quanh góc đường.",
+        note: "Chú thích đề gốc: Phương án C thiếu động từ ('It is on the map').",
+      },
+      {
+        id: 98,
+        cat: "dialogue",
+        q: "Guest: Is there an admission charge? Travel Agent: .................",
+        trans: "Khách hỏi: Có phí vào cửa không? Nhân viên trả lời: Tùy từng nơi. Một số khu trưng bày miễn phí, một số thì không.",
+        opts: [
+          { k: "A", t: "I'm not sure. Would you mind showing me the seating chat", tr: "Tôi không chắc. Bạn vui lòng cho tôi xem sơ đồ chỗ ngồi được không" },
+          { k: "B", t: "I'm afraid everything is sold out", tr: "Tôi e rằng mọi thứ đã bán hết" },
+          { k: "C", t: "It depends. Some exhibits are free, and some aren't.", tr: "Tùy từng nơi. Một số khu trưng bày miễn phí, một số thì không" },
+        ],
+        ans: "C",
+        exp: "'Admission charge' là phí vào cửa; đáp án C giải thích rõ tình huống vé vào khu trưng bày.",
+      },
+      {
+        id: 99,
+        cat: "dialogue",
+        q: "Guest: I would like to buy insurance, please. Travel Agent: .................",
+        trans: "Khách muốn mua bảo hiểm. Đại lý du lịch trả lời: Giá là 30 đô la",
+        opts: [
+          { k: "A", t: "It costs $30", tr: "Giá là 30 đô la" },
+          { k: "B", t: "It's full", tr: "Nó đã đầy / kín chỗ" },
+          { k: "C", t: "It's enough", tr: "Nó đủ rồi" },
+        ],
+        ans: "A",
+        exp: "Báo giá dịch vụ/bảo hiểm dùng 'It costs $30'.",
+      },
+      {
+        id: 100,
+        cat: "dialogue",
+        q: "Guest: Hello. May I please speak to Mr. Nguyen? Travel Agent: .................",
+        trans: "Khách hỏi có thể nói chuyện với ông Nguyễn không. Nhân viên trả lời: Xin vui lòng chờ một giây",
+        opts: [
+          { k: "A", t: "He's good at speaking English", tr: "Anh ấy nói tiếng Anh giỏi" },
+          { k: "B", t: "One second, please .", tr: "Xin vui lòng chờ một giây" },
+          { k: "C", t: "Speaking?", tr: "Tôi đang nghe đây?" },
+        ],
+        ans: "B",
+        exp: "Khi nối máy hoặc gọi người nghe điện thoại, câu đáp lịch sự là 'One second, please.'.",
+      },
+      {
+        id: 101,
+        cat: "dialogue",
+        q: "Travel Agent: Would you like to leave a message? Guest: .................",
+        trans: "Đại lý hỏi: Bạn có muốn để lại lời nhắn không? Khách trả lời: Không, cảm ơn. Tôi sẽ gọi lại sau.",
+        opts: [
+          { k: "A", t: "You must have the wrong number", tr: "Chắc hẳn bạn đã gọi nhầm số" },
+          { k: "B", t: "No, thanks. I'll call back later", tr: "Không, cảm ơn. Tôi sẽ gọi lại sau" },
+          { k: "C", t: "What's the message", tr: "Lời nhắn là gì" },
+        ],
+        ans: "B",
+        exp: "Câu trả lời lịch sự khi không để lại lời nhắn là 'No, thanks. I'll call back later.'.",
+      },
+      {
+        id: 102,
+        cat: "dialogue",
+        q: "Employee: The Blue House. How may I help you? Man: ...........................",
+        trans: "Nhân viên nhà hàng Blue House hỏi có thể giúp gì. Khách muốn đặt bàn lúc 7 giờ tối.",
+        opts: [
+          { k: "A", t: "Oh! Is it my number?", tr: "Ồ! Đó có phải số của tôi không?" },
+          { k: "B", t: "Yes, you can", tr: "Vâng, bạn có thể" },
+          { k: "C", t: "Hi, I'd like a table for 7:00 p.m., please.", tr: "Chào bạn, tôi muốn đặt bàn lúc 7 giờ tối." },
+        ],
+        ans: "C",
+        exp: "Khách nêu yêu cầu đặt bàn ('a table for 7:00 p.m.') sau lời chào hỗ trợ của nhân viên.",
+      },
+      {
+        id: 103,
+        cat: "dialogue",
+        q: "Travel Agent: How many people are there in your tour? Tourist: ...........................",
+        trans: "Đại lý hỏi có bao nhiêu người trong tour. Du khách trả lời: Tôi sẽ đi một mình",
+        opts: [
+          { k: "A", t: "There are 4 people in Minh's tour", tr: "Có 4 người trong tour của Minh" },
+          { k: "B", t: "I will be by myself", tr: "Tôi sẽ đi một mình" },
+          { k: "C", t: "There are 5 people in my family", tr: "Gia đình tôi có 5 người" },
+        ],
+        ans: "B",
+        exp: "'By myself' nghĩa là tự mình / đi một mình.",
+      },
+      {
+        id: 104,
+        cat: "dialogue",
+        q: "Tourist: Is Universal Studios open during Christmas? Clerk: ...........................",
+        trans: "Du khách hỏi Universal Studios có mở cửa dịp Giáng sinh không. Nhân viên trả lời: Khu này mở cửa mùa lễ hội, nhưng đóng cửa vào đúng ngày Giáng sinh.",
+        opts: [
+          { k: "A", t: "Yes, it is.", tr: "Vâng, đúng vậy" },
+          { k: "B", t: "It's closed today", tr: "Hôm nay đóng cửa" },
+          { k: "C", t: "It's open during the holiday season, but it's closed on Christmas Day", tr: "Mở cửa mùa lễ hội, nhưng đóng cửa vào ngày Giáng sinh" },
+        ],
+        ans: "C",
+        exp: "Đáp án C cung cấp đầy đủ thông tin về lịch mở cửa dịp lễ và ngày Giáng sinh.",
+      },
+      {
+        id: 105,
+        cat: "dialogue",
+        q: "Guest: May I please have a receipt? Clerk: .................",
+        trans: "Khách xin hóa đơn. Nhân viên trả lời: Vâng. Hóa đơn và tiền thừa của bạn đây.",
+        opts: [
+          { k: "A", t: "Yes. Here's your receipt and here's your change.", tr: "Vâng. Hóa đơn và tiền thừa của bạn đây" },
+          { k: "B", t: "Yes, it's $10", tr: "Vâng, là 10 đô la" },
+          { k: "C", t: "We only accept credit card", tr: "Chúng tôi chỉ chấp nhận thẻ tín dụng" },
+        ],
+        ans: "A",
+        exp: "'Receipt' là hóa đơn, 'change' là tiền thừa trả lại sau khi thanh toán.",
+      },
+      {
+        id: 106,
+        cat: "dialogue",
+        q: "Guest: There's a mistake with the bill. Clerk: .................",
+        trans: "Khách nói hóa đơn có sai sót. Nhân viên trả lời: Ồ! Có vấn đề gì vậy?",
+        opts: [
+          { k: "A", t: "It's not my mistake", tr: "Đó không phải lỗi của tôi" },
+          { k: "B", t: "What's the bill?", tr: "Hóa đơn là gì?" },
+          { k: "C", t: "Oh! What seems to be the problem?", tr: "Ồ! Có vấn đề gì vậy?" },
+        ],
+        ans: "C",
+        exp: "Khi khách phản ánh hóa đơn có sai sót, nhân viên hỏi xem vấn đề là gì ('What seems to be the problem?').",
+      },
+      {
+        id: 107,
+        cat: "dialogue",
+        q: "Guest: I'd like to make a reservation for five people this Saturday night at 7. Restaurant staff: .................",
+        trans: "Khách muốn đặt bàn cho năm người vào tối thứ Bảy lúc 7 giờ. Nhân viên nhà hàng trả lời: Xin lỗi, lúc đó chúng tôi không còn bàn trống.",
+        opts: [
+          { k: "A", t: "We have a table available at 8 p.m", tr: "Chúng tôi còn bàn lúc 8 giờ tối" },
+          { k: "B", t: "We can keep table for 15 minutes", tr: "Chúng tôi có thể giữ bàn trong 15 phút" },
+          { k: "C", t: "Sorry, we don't have any tables available then.", tr: "Xin lỗi, lúc đó chúng tôi không còn bàn trống" },
+        ],
+        ans: "C",
+        exp: "Đáp án C trả lời trực tiếp việc hết bàn trống vào khung giờ khách muốn đặt.",
+      },
+      {
+        id: 108,
+        cat: "dialogue",
+        q: "Guest: May I please change tonight's dinner reservation for lunch tomorrow? Restaurant staff: .................",
+        trans: "Khách muốn đổi đặt bàn tối nay sang bữa trưa ngày mai. Nhân viên nhà hàng trả lời: Không vấn đề gì đâu thưa ông. Mấy giờ ạ?",
+        opts: [
+          { k: "A", t: "I cannot help you", tr: "Tôi không thể giúp bạn" },
+          { k: "B", t: "That shouldn't be a problem, sir. What time?", tr: "Không vấn đề gì đâu thưa ông. Mấy giờ ạ?" },
+          { k: "C", t: "You don't need to do that", tr: "Bạn không cần làm vậy đâu" },
+        ],
+        ans: "B",
+        exp: "Phản hồi hỗ trợ khách đổi lịch đặt bàn và hỏi thêm khung giờ cụ thể.",
+      },
+      {
+        id: 109,
+        cat: "dialogue",
+        q: "Guest1: Excuse me. Do you know where the nearest train station is? Man: ...........................",
+        trans: "Du khách hỏi ga tàu gần nhất ở đâu. Người đàn ông trả lời: Nhà ga gần nhất nằm trên phố King",
+        opts: [
+          { k: "A", t: "The next train is calling for Cambridge", tr: "Chuyến tàu tiếp theo đang chuẩn bị khởi hành đi Cambridge" },
+          { k: "B", t: "The nearest station is on King Street", tr: "Nhà ga gần nhất nằm trên phố King" },
+          { k: "C", t: "It's not far", tr: "Không xa lắm" },
+        ],
+        ans: "B",
+        exp: "Trả lời thẳng vào câu hỏi vị trí ga tàu gần nhất ('on King Street').",
+      },
+      {
+        id: 110,
+        cat: "dialogue",
+        q: "Tourist: When does the show start? Clerk: ...........................",
+        trans: "Du khách hỏi buổi biểu diễn bắt đầu lúc mấy giờ. Nhân viên trả lời: Nó bắt đầu lúc 7 giờ 30 và kết thúc khoảng 9 giờ 50",
+        opts: [
+          { k: "A", t: "It starts at 7:30 and finishes around 9:50", tr: "Nó bắt đầu lúc 7 giờ 30 và kết thúc khoảng 9 giờ 50" },
+          { k: "B", t: "It is closed", tr: "Nó đóng cửa" },
+          { k: "C", t: "It's very boring", tr: "Nó rất nhàm chán" },
+        ],
+        ans: "A",
+        exp: "Đáp án A cung cấp giờ bắt đầu và kết thúc của suất diễn.",
+      },
+      {
+        id: 111,
+        cat: "dialogue",
+        q: "Tourist: Excuse me. What time will the train arrive in Edinburgh? Clerk: ...........................",
+        trans: "Du khách hỏi tàu đến Edinburgh lúc mấy giờ. Nhân viên trả lời: Tàu dự kiến đến Edinburgh lúc 5 giờ 30 chiều",
+        opts: [
+          { k: "A", t: "I will visit Edinburgh one day", tr: "Một ngày nào đó tôi sẽ đến thăm Edinburgh" },
+          { k: "B", t: "The train is scheduled to arrive in Edinburgh at 5:30 p.m.", tr: "Tàu dự kiến đến Edinburgh lúc 5 giờ 30 chiều" },
+          { k: "C", t: "Edinburgh is a beauty city", tr: "Edinburgh là một thành phố đẹp" },
+        ],
+        ans: "B",
+        exp: "Đáp án B trả lời chính xác giờ tàu dự kiến tới Edinburgh ('at 5:30 p.m.').",
+      },
+      {
+        id: 112,
+        cat: "dialogue",
+        q: "Tourist: Would you mind waiting me here for a few minutes? Travel Agent: .................",
+        trans: "Du khách hỏi nhân viên có thể đợi ở đây vài phút không. Đại lý trả lời: Được! Mong bạn sớm quay lại",
+        opts: [
+          { k: "A", t: "It's none of my business", tr: "Đó không phải việc của tôi" },
+          { k: "B", t: "OK! Please come back soon", tr: "Được! Mong bạn sớm quay lại" },
+          { k: "C", t: "I'll be back", tr: "Tôi sẽ quay lại" },
+        ],
+        ans: "B",
+        exp: "Đáp án B đồng ý đợi và nhắn khách sớm quay lại.",
+      },
+      {
+        id: 113,
+        cat: "dialogue",
+        q: "Tourist: When is the next guided tour, please? Travel Agent: .................",
+        trans: "Du khách hỏi chuyến tham quan có hướng dẫn tiếp theo khi nào. Đại lý trả lời: Vâng, có",
+        opts: [
+          { k: "A", t: "It costs $20", tr: "Giá là 20 đô la" },
+          { k: "B", t: "Yes, there is", tr: "Vâng, có" },
+          { k: "C", t: "The next tour starts at 2 p.m.", tr: "Tour tiếp theo bắt đầu lúc 2 giờ chiều" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn trong tài liệu gốc là B ('Yes, there is').",
+      },
+      {
+        id: 114,
+        cat: "dialogue",
+        q: "Tourist: Is there a brochure for this exhibition? Clerk: ...........................",
+        trans: "Du khách hỏi có tờ giới thiệu cho triển lãm không. Nhân viên trả lời: Vâng. Bạn có thể lấy một cái tại quầy vé.",
+        opts: [
+          { k: "A", t: "I don't know", tr: "Tôi không biết" },
+          { k: "B", t: "Yes. You can get one at the ticket counter", tr: "Vâng. Bạn có thể lấy một cái tại quầy vé" },
+          { k: "C", t: "We have a new exhibition every three months.", tr: "Chúng tôi có một triển lãm mới sau mỗi ba tháng" },
+        ],
+        ans: "B",
+        exp: "'Brochure' là tờ rơi/tài liệu giới thiệu triển lãm, khách có thể lấy tại quầy vé.",
+      },
+      {
+        id: 115,
+        cat: "dialogue",
+        q: "Tourist: I'd like to check out, please. Hotel Staff: .................",
+        trans: "Du khách muốn làm thủ tục trả phòng. Nhân viên khách sạn trả lời: Chắc chắn rồi. Số phòng của bạn là bao nhiêu?",
+        opts: [
+          { k: "A", t: "Are you sure?", tr: "Bạn có chắc không?" },
+          { k: "B", t: "Sure. What's your room number?", tr: "Chắc chắn rồi. Số phòng của bạn là bao nhiêu?" },
+          { k: "C", t: "Where do you do now?.", tr: "Bây giờ bạn làm gì?" },
+        ],
+        ans: "B",
+        exp: "Khi khách trả phòng ('check out'), lễ tân hỏi số phòng ('What's your room number?').",
+      },
+      {
+        id: 116,
+        cat: "dialogue",
+        q: "Tourist: Would you mind keeping my baggage at the reception desk until this afternoon? Hotel Staff: .................",
+        trans: "Du khách muốn gửi hành lý tại quầy lễ tân đến chiều. Nhân viên khách sạn trả lời: Buổi chiều tôi không có ở đây",
+        opts: [
+          { k: "A", t: "Do you have your luggage tag?", tr: "Bạn có thẻ hành lý không?" },
+          { k: "B", t: "That's fine. Please fill out this form and attach it to your baggage", tr: "Được thôi. Vui lòng điền mẫu này và gắn vào hành lý" },
+          { k: "C", t: "I am not here in the afternoon", tr: "Buổi chiều tôi không có ở đây" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn trong tài liệu gốc là C ('I am not here in the afternoon').",
+      },
+      {
+        id: 117,
+        cat: "dialogue",
+        q: "Tourist: Excuse me. I have to leave early in the morning. Would it be possible to pay my bill now? Hotel Staff: .................",
+        trans: "Du khách phải rời đi sáng sớm và muốn thanh toán hóa đơn ngay. Nhân viên khách sạn trả lời: Chắc chắn rồi. Số phòng của bạn là bao nhiêu?",
+        opts: [
+          { k: "A", t: "Where do you go in the early morning", tr: "Bạn đi đâu vào sáng sớm?" },
+          { k: "B", t: "No. Thanks", tr: "Không. Cảm ơn" },
+          { k: "C", t: "Sure. What's your room number?", tr: "Chắc chắn rồi. Số phòng của bạn là bao nhiêu?" },
+        ],
+        ans: "C",
+        exp: "Nhân viên đồng ý hỗ trợ thanh toán trước và hỏi số phòng của khách.",
+      },
+      {
+        id: 118,
+        cat: "dialogue",
+        q: "Flight attendant: Is everything all right, sir? Guest: ...........................",
+        trans: "Tiếp viên hỏi mọi thứ có ổn không. Khách trả lời: Tôi đang cảm thấy say máy bay.",
+        opts: [
+          { k: "A", t: "I'm lost", tr: "Tôi bị lạc" },
+          { k: "B", t: "I'm feeling airsick", tr: "Tôi đang cảm thấy say máy bay" },
+          { k: "C", t: "I'm busy", tr: "Tôi đang bận" },
+        ],
+        ans: "B",
+        exp: "'Airsick' là chứng say máy bay khi đi máy bay.",
+      },
+      {
+        id: 119,
+        cat: "dialogue",
+        q: "Guest: May I please have some more bread? Flight attendant: .................",
+        trans: "Khách xin thêm bánh mì. Tiếp viên trả lời: Nước cam của bạn đây",
+        opts: [
+          { k: "A", t: "Which would you like?", tr: "Bạn muốn loại nào?" },
+          { k: "B", t: "Here is your orange juice", tr: "Nước cam của bạn đây" },
+          { k: "C", t: "Of course. I'll bring you some more in a moment", tr: "Tất nhiên rồi. Tôi sẽ mang thêm cho bạn ngay" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn trong tài liệu gốc là B ('Here is your orange juice').",
+      },
+      {
+        id: 120,
+        cat: "dialogue",
+        q: "Guest: May I please have a vegetarian meal instead? Flight attendant: .................",
+        trans: "Khách muốn đổi sang suất ăn chay. Tiếp viên trả lời: Được. Tôi sẽ sắp xếp cho bạn.",
+        opts: [
+          { k: "A", t: "OK. I'll arrange that for you.", tr: "Được. Tôi sẽ sắp xếp cho bạn" },
+          { k: "B", t: "Are you finished?", tr: "Bạn dùng xong chưa?" },
+          { k: "C", t: "Coffee with milk, please.", tr: "Cho tôi cà phê sữa" },
+        ],
+        ans: "A",
+        exp: "'Vegetarian meal' là suất ăn chay; tiếp viên nhận lời sắp xếp cho khách.",
+      },
+      {
+        id: 121,
+        cat: "dialogue",
+        q: "Guest: Excuse me. Does anyone speak Vietnamese? Flight attendant: .................",
+        trans: "Khách hỏi có ai nói tiếng Việt không. Tiếp viên trả lời: Tôi nói được tiếng Việt. Tôi có thể giúp gì cho bạn?",
+        opts: [
+          { k: "A", t: "Let me's show you", tr: "Để tôi chỉ cho bạn" },
+          { k: "B", t: "Who does speak Vietnamese here?", tr: "Ai nói được tiếng Việt ở đây?" },
+          { k: "C", t: "I speak Vietnamese. How can I help you?", tr: "Tôi nói được tiếng Việt. Tôi có thể giúp gì cho bạn?" },
+        ],
+        ans: "C",
+        exp: "Tiếp viên xác nhận biết nói tiếng Việt và hỏi cách hỗ trợ khách.",
+      },
+      {
+        id: 122,
+        cat: "dialogue",
+        q: "Tourist: Hello. I'm interested in joining one of your group tours. Travel Agent: .................?",
+        trans: "Du khách muốn tham gia một tour theo nhóm. Đại lý du lịch hỏi: Bạn quan tâm đến tour nào?",
+        opts: [
+          { k: "A", t: "Which are you interested in?", tr: "Bạn quan tâm đến tour nào?" },
+          { k: "B", t: "Does the price cover it?", tr: "Giá đã bao gồm khoản đó chưa?" },
+          { k: "C", t: "Does the tour fee include insurance?", tr: "Phí tour có bao gồm bảo hiểm không?" },
+        ],
+        ans: "A",
+        exp: "Khách nói muốn tham gia tour nhóm, nhân viên hỏi cụ thể khách quan tâm tour nào ('Which are you interested in?').",
+      },
+      {
+        id: 123,
+        cat: "dialogue",
+        q: "Travel Agent: ................. Tourist: Thank you for your help.",
+        trans: "Đại lý du lịch: Vé của bạn đã được đặt. Du khách: Cảm ơn bạn đã giúp đỡ.",
+        opts: [
+          { k: "A", t: "I want to buy 2 tickets", tr: "Tôi muốn mua 2 vé" },
+          { k: "B", t: "Your ticket has been booked", tr: "Vé của bạn đã được đặt" },
+          { k: "C", t: "Ticket is very expensive", tr: "Vé rất đắt" },
+        ],
+        ans: "B",
+        exp: "Khách cảm ơn sau khi nhân viên báo vé đã được đặt xong ('Your ticket has been booked').",
+        note: "Chú thích đề gốc: Phần lời mở đầu của khách trước câu này bị thiếu/lược bớt.",
+      },
+      {
+        id: 124,
+        cat: "dialogue",
+        q: "Travel Agent: ................. Tourist: I'm not sure about the return date.",
+        trans: "Đại lý du lịch hỏi: Khi nào bạn muốn quay về? Du khách: Tôi chưa chắc về ngày trở về.",
+        opts: [
+          { k: "A", t: "I'm not sure, too.", tr: "Tôi cũng không chắc" },
+          { k: "B", t: "When would you like to return?", tr: "Khi nào bạn muốn quay về?" },
+          { k: "C", t: "Do you prefer morning flight?", tr: "Bạn thích chuyến bay buổi sáng hơn không?" },
+        ],
+        ans: "B",
+        exp: "Khách trả lời về 'return date' (ngày trở về), phù hợp với câu hỏi 'When would you like to return?'.",
+      },
+      {
+        id: 125,
+        cat: "dialogue",
+        q: "Tourist: Can I take picture during the show? Clerk: .................",
+        trans: "Du khách hỏi có thể chụp ảnh trong buổi biểu diễn không. Nhân viên trả lời: Xin lỗi. Không được phép mang máy ảnh vào bên trong.",
+        opts: [
+          { k: "A", t: "Sorry. Cameras are not allowed inside", tr: "Xin lỗi. Không được phép mang máy ảnh vào bên trong" },
+          { k: "B", t: "Let's enjoy the show", tr: "Hãy cùng thưởng thức buổi biểu diễn" },
+          { k: "C", t: "No. Just one", tr: "Không. Chỉ một thôi" },
+        ],
+        ans: "A",
+        exp: "Trả lời quy định không cho phép máy ảnh/chụp ảnh bên trong buổi biểu diễn.",
+      },
+      {
+        id: 126,
+        cat: "dialogue",
+        q: "Tourist: Is there an age limit for the show? Clerk: ...........................",
+        trans: "Du khách hỏi có giới hạn độ tuổi cho buổi biểu diễn không. Nhân viên trả lời: Bạn phải từ 18 tuổi trở lên mới được vào",
+        opts: [
+          { k: "A", t: "It's limited", tr: "Có giới hạn" },
+          { k: "B", t: "Yes, that's right", tr: "Vâng, đúng vậy" },
+          { k: "C", t: "You have to be 18 or over to get in", tr: "Bạn phải từ 18 tuổi trở lên mới được vào" },
+        ],
+        ans: "C",
+        exp: "Đáp án C nêu rõ độ tuổi tối thiểu để vào xem ('18 or over').",
+      },
+      {
+        id: 127,
+        cat: "dialogue",
+        q: "Tourist: I must have left my bag in the taxi! What should I do now? Travel Agent: ...........................",
+        trans: "Du khách nghĩ mình để quên túi trong taxi và hỏi nên làm gì. Đại lý trả lời: Đó không phải việc của tôi.",
+        opts: [
+          { k: "A", t: "I think I lost my bag", tr: "Tôi nghĩ mình đã làm mất túi" },
+          { k: "B", t: "It's none of my business", tr: "Đó không phải việc của tôi" },
+          { k: "C", t: "You should call the taxi company as soon as possible", tr: "Bạn nên gọi cho hãng taxi sớm nhất có thể" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn trong tài liệu gốc là B ('It's none of my business').",
+      },
+      {
+        id: 128,
+        cat: "dialogue",
+        q: "Tourist: Where the Lost and Found? Ground staff: .................",
+        trans: "Du khách hỏi phòng đồ thất lạc ở đâu. Nhân viên mặt đất trả lời: Nó ở tầng một.",
+        opts: [
+          { k: "A", t: "I don't remember where I left it", tr: "Tôi không nhớ mình để nó ở đâu" },
+          { k: "B", t: "It's on the first floor", tr: "Nó ở tầng một" },
+          { k: "C", t: "I get lost", tr: "Tôi bị lạc" },
+        ],
+        ans: "B",
+        exp: "Hỏi vị trí phòng đồ thất lạc ('Where...') trả lời bằng vị trí tầng ('on the first floor').",
+      },
+      {
+        id: 129,
+        cat: "dialogue",
+        q: "Guest: Can you suggest some beautiful places to visit in Thanh Hoa province? Travel Agent: .................",
+        trans: "Khách hỏi có thể gợi ý những địa điểm đẹp để tham quan ở tỉnh Thanh Hóa không. Đại lý trả lời: Điều đó thực sự phụ thuộc vào thời tiết.",
+        opts: [
+          { k: "A", t: "It's really depend on the weather", tr: "Điều đó thực sự phụ thuộc vào thời tiết" },
+          { k: "B", t: "I suggest Sam Son Beach and Pu Luong", tr: "Tôi gợi ý bãi biển Sầm Sơn và Pù Luông" },
+          { k: "C", t: "The tour starts at 8 a.m.", tr: "Tour bắt đầu lúc 8 giờ sáng" },
+        ],
+        ans: "A",
+        exp: "Đáp án chuẩn ghi trong tài liệu là A.",
+        note: "Chú thích đề gốc: Trong tài liệu gốc câu này chỉ liệt kê phương án A (thiếu B và C).",
+      },
+      {
+        id: 130,
+        cat: "dialogue",
+        q: "Travel Agent: Do you enjoy your trip? Tourist: .................",
+        trans: "Đại lý hỏi du khách có thích chuyến đi không. Du khách trả lời: Vâng. Rất tuyệt.",
+        opts: [
+          { k: "A", t: "It's my pleasure", tr: "Đó là niềm vinh hạnh của tôi" },
+          { k: "B", t: "Yes. That's great", tr: "Vâng. Rất tuyệt" },
+          { k: "C", t: "OK. Go ahead.", tr: "Được. Cứ tiến hành đi" },
+        ],
+        ans: "B",
+        exp: "Trả lời tích cực cho câu hỏi về chuyến đi ('Do you enjoy your trip?') là 'Yes. That's great.'.",
+      },
+      {
+        id: 131,
+        cat: "dialogue",
+        q: "Tourist: Do you arrange water sport for guests? Travel Agent: ......",
+        trans: "Du khách hỏi có tổ chức hoạt động thể thao dưới nước cho khách không. Đại lý trả lời: Thiết bị đã được bao gồm trong giá",
+        opts: [
+          { k: "A", t: "The equipment is included in the price", tr: "Thiết bị đã được bao gồm trong giá" },
+          { k: "B", t: "The pool is now open", tr: "Bể bơi hiện đang mở cửa" },
+          { k: "C", t: "Water sports are dangerous", tr: "Các môn thể thao dưới nước rất nguy hiểm" },
+        ],
+        ans: "A",
+        exp: "Đáp án A đề cập đến thiết bị ('equipment') liên quan đến hoạt động thể thao dưới nước.",
+      },
+      {
+        id: 132,
+        cat: "dialogue",
+        q: "Tourist: When will the tour group get back? Travel Agent: .................",
+        trans: "Du khách hỏi khi nào đoàn tour quay về. Đại lý trả lời: Chúng ta sẽ trở về khách sạn lúc 5 giờ 30 chiều.",
+        opts: [
+          { k: "A", t: "It will cost $75 for one person", tr: "Chi phí cho một người là 75 đô la" },
+          { k: "B", t: "We'll stop at Memorial Hall for an hour", tr: "Chúng ta sẽ dừng ở Nhà tưởng niệm một tiếng" },
+          { k: "C", t: "We'll return to the hotel at 5:30 pm", tr: "Chúng ta sẽ trở về khách sạn lúc 5 giờ 30 chiều" },
+        ],
+        ans: "C",
+        exp: "Hỏi khi nào đoàn quay về ('When will... get back?') trả lời bằng 'We'll return to the hotel at 5:30 pm'.",
+      },
+      {
+        id: 133,
+        cat: "dialogue",
+        q: "Travel Agent: ................. Tourist: I'd prefer to see some modern attractions.",
+        trans: "Đại lý hỏi về sự quan tâm đến các di tích lịch sử; du khách nói thích xem các điểm tham quan hiện đại.",
+        opts: [
+          { k: "A", t: "When would you like to tour city?", tr: "Khi nào bạn muốn tham quan thành phố?" },
+          { k: "B", t: "Have you seen a brochure of our tours?", tr: "Bạn đã xem tập tài liệu giới thiệu các tour của chúng tôi chưa?" },
+          { k: "C", t: "Are you interested in historical sites?", tr: "Bạn có quan tâm đến các di tích lịch sử không?" },
+        ],
+        ans: "C",
+        exp: "Khách nêu lựa chọn thích điểm hiện đại ('modern attractions') đối lập với 'historical sites' ở câu C.",
+      },
+      {
+        id: 134,
+        cat: "dialogue",
+        q: "Tourist: How long will this tour take? Travel Agent: .................",
+        trans: "Du khách hỏi tour kéo dài bao lâu. Đại lý trả lời: Đây là tour kéo dài tám tiếng.",
+        opts: [
+          { k: "A", t: "We'll see you tomorrow", tr: "Hẹn gặp bạn vào ngày mai" },
+          { k: "B", t: "We will get back to the hotel at 6 p.m.", tr: "Chúng ta sẽ trở về khách sạn lúc 6 giờ tối" },
+          { k: "C", t: "It's an eight-hour tour", tr: "Đây là tour kéo dài tám tiếng" },
+        ],
+        ans: "C",
+        exp: "'How long will this tour take?' hỏi độ dài thời gian của tour, trả lời bằng 'It's an eight-hour tour'.",
+      },
+      {
+        id: 135,
+        cat: "dialogue",
+        q: "Tourist: Is there an opening for the City tour on Monday? Travel Agent: .................",
+        trans: "Du khách hỏi tour tham quan thành phố vào thứ Hai còn chỗ không. Đại lý trả lời: Không, nơi đó đóng cửa vào thứ Hai",
+        opts: [
+          { k: "A", t: "Yes, there's one ticket left for the show", tr: "Vâng, còn một vé cho buổi biểu diễn" },
+          { k: "B", t: "No. Would you like to reserve a place?", tr: "Không. Bạn có muốn đặt chỗ không?" },
+          { k: "C", t: "No, it is closed on Monday", tr: "Không, nơi đó đóng cửa vào thứ Hai" },
+        ],
+        ans: "C",
+        exp: "Đáp án C cho biết lý do không có tour/mở cửa vào thứ Hai ('closed on Monday').",
+      },
+      {
+        id: 136,
+        cat: "culture",
+        q: "In 1906, the French colonial government started to develop ...... into a famous holiday resort in Indochina. Bao Dai- the last emperor of Nguyen Dynasty had his own villas there. This place is famous for its landscape such as: Doc Cuoc temple, Co Tien pagoda, Truong Le mountain.",
+        trans: "Năm 1906, chính quyền thuộc địa Pháp bắt đầu phát triển địa điểm nào thành khu nghỉ dưỡng nổi tiếng ở Đông Dương? Nơi đây có cảnh quan như đền Độc Cước, chùa Cô Tiên và núi Trường Lệ.",
+        opts: [
+          { k: "A", t: "Sam Son Beach", tr: "Bãi biển Sầm Sơn" },
+          { k: "B", t: "Doc Cuoc Temple", tr: "Đền Độc Cước" },
+          { k: "C", t: "Co Tien Temple", tr: "Đền Cô Tiên" },
+        ],
+        ans: "A",
+        exp: "Bãi biển Sầm Sơn ('Sam Son Beach') ở Thanh Hóa gắn liền với núi Trường Lệ, đền Độc Cước, đền/chùa Cô Tiên và từng là khu nghỉ dưỡng nổi tiếng từ đầu thế kỷ XX.",
+      },
+      {
+        id: 137,
+        cat: "culture",
+        q: "..... is a unique stone construction in Vietnam and Southeast Asia. It was built in 1397, composed of the Inner Citadel, La Thanh Outer Wall and Nam Giao Alter covers 155.5 ha, surrounded by a buffer zone of 5078.5 ha. It's located in accordance with geomantic principles in a landscape of great scenic beauty between the Ma and Buoi rivers.",
+        trans: "Địa danh nào là công trình bằng đá độc đáo ở Việt Nam và Đông Nam Á, được xây dựng năm 1397, gồm Thành Nội, La Thành và đàn Nam Giao, nằm giữa sông Mã và sông Bưởi?",
+        opts: [
+          { k: "A", t: "One Pillar Pagoda", tr: "Chùa Một Cột" },
+          { k: "B", t: "Temple of Literature", tr: "Văn Miếu – Quốc Tử Giám" },
+          { k: "C", t: "Ho Dynasty Citadel", tr: "Thành Nhà Hồ" },
+        ],
+        ans: "C",
+        exp: "Thành Nhà Hồ ('Ho Dynasty Citadel') được xây dựng năm 1397 bằng đá quy mô lớn tại Thanh Hóa, gồm Thành Nội, La Thành và đàn Nam Giao.",
+      },
+      {
+        id: 138,
+        cat: "culture",
+        q: "..... is the most famous artifact of the Southeast Asian Dong Son culture, a complex society of farmers and sailors who lived in what is today northern Vietnam, and made bronze and iron objects between about 600 BC and AD 200.",
+        trans: "Hiện vật nào nổi tiếng nhất của văn hóa Đông Sơn ở Đông Nam Á, thuộc cộng đồng cư dân nông nghiệp và hàng hải cổ đại ở miền Bắc Việt Nam?",
+        opts: [
+          { k: "A", t: "Dong Son Drum", tr: "Trống đồng Đông Sơn" },
+          { k: "B", t: "Bronze Age", tr: "Thời đại đồ đồng" },
+          { k: "C", t: "Central Highlands Gongs", tr: "Không gian văn hóa cồng chiêng Tây Nguyên" },
+        ],
+        ans: "A",
+        exp: "Trống đồng Đông Sơn ('Dong Son Drum') là hiện vật tiêu biểu nhất của văn hóa Đông Sơn cổ đại.",
+      },
+      {
+        id: 139,
+        cat: "culture",
+        q: "...... lies on a spacious location at the southern part of Truong Le mountain. It is the worship place for a woman in the past who used to cure local people get out of diseases. In 1906, Uncle Ho visited the temple and had taking many photos with Thanh Hoa's People during his visit here.",
+        trans: "Địa điểm nào nằm ở phía nam núi Trường Lệ, thờ một người phụ nữ xưa từng chữa bệnh cho người dân địa phương?",
+        opts: [
+          { k: "A", t: "Doc Cuoc Temple", tr: "Đền Độc Cước" },
+          { k: "B", t: "Temple of Later Le Dynasty", tr: "Đền thờ Hậu Lê" },
+          { k: "C", t: "Co Tien Temple", tr: "Đền Cô Tiên" },
+        ],
+        ans: "A",
+        exp: "Đáp án chuẩn theo tài liệu gốc là A ('Doc Cuoc Temple').",
+      },
+      {
+        id: 140,
+        cat: "culture",
+        q: "Located in the heart of Thanh Hoa city, on Le Hoan street, Dien Bien ward; ......exhibits objects, documents and images which are related to many activities during his visit to the province. The place covers an area of 12.000m2 and consist of some main sections: a museum, garden, lotus pond, work place....",
+        trans: "Địa điểm nào ở trung tâm thành phố Thanh Hóa trưng bày hiện vật, tài liệu và hình ảnh liên quan đến những lần Chủ tịch Hồ Chí Minh thăm tỉnh?",
+        opts: [
+          { k: "A", t: "Ho Chi Minh Memorial Complex", tr: "Khu tưởng niệm Chủ tịch Hồ Chí Minh" },
+          { k: "B", t: "Thanh Hoa Museum", tr: "Bảo tàng Thanh Hóa" },
+          { k: "C", t: "Temple of Later Le Dynasty", tr: "Đền thờ Hậu Lê" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn theo tài liệu gốc là C ('Temple of Later Le Dynasty').",
+      },
+      {
+        id: 141,
+        cat: "culture",
+        q: "It was built in 1904 as a suspension bridge with an arch shape which was known as the most modern works in Indochina at that time. ...... was considered to be one of the symbols of the Vietnamese resilience during the war. The Bridge was the only bridge across the Ma River ensuring the flow of man-force and war materials by road from North into South Vietnam.",
+        trans: "Cây cầu nào được xây dựng năm 1904 theo dạng cầu treo hình vòm và từng là tuyến cầu quan trọng qua sông Mã trong chiến tranh?",
+        opts: [
+          { k: "A", t: "Ham Rong Bridge", tr: "Cầu Hàm Rồng" },
+          { k: "B", t: "Do Len Bridge", tr: "Cầu Đò Lèn" },
+          { k: "C", t: "Hoang Long Bridge", tr: "Cầu Hoàng Long" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn theo tài liệu gốc là C ('Hoang Long Bridge').",
+      },
+      {
+        id: 142,
+        cat: "culture",
+        q: "This is a spiritual cultural tourist attraction of Thanh Hoa province. Located on Ham Rong Range, covering an area of 400 hectares on the isolated hill by the side of Ma river, ...... is the home of Buddha followers.",
+        trans: "Địa điểm tâm linh nào nằm trên dãy núi Hàm Rồng, rộng khoảng 400 ha và là nơi tu học của các Phật tử?",
+        opts: [
+          { k: "A", t: "Ham Rong Dong Son Ancient Village", tr: "Làng cổ Đông Sơn – Hàm Rồng" },
+          { k: "B", t: "Temple of Vietnamese Heroic Mothers and Martyrs", tr: "Đền thờ Bà mẹ Việt Nam anh hùng và các liệt sĩ" },
+          { k: "C", t: "Truc Lam Monastery", tr: "Thiền viện Trúc Lâm" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn theo tài liệu gốc là B ('Temple of Vietnamese Heroic Mothers and Martyrs').",
+      },
+      {
+        id: 143,
+        cat: "culture",
+        q: "..... is one of the largest annual spring festivals in the country. It takes place in Trieu Loc commune of Hau Loc district in the northern province of Thanh Hoa on March 27, the 22nd day of the second lunar month.",
+        trans: "Lễ hội nào là một trong những lễ hội mùa xuân thường niên lớn nhất cả nước, diễn ra tại huyện Hậu Lộc, Thanh Hóa?",
+        opts: [
+          { k: "A", t: "Ba Trieu Temple Festival", tr: "Lễ hội đền Bà Triệu" },
+          { k: "B", t: "Am Tien Festival", tr: "Lễ hội Am Tiên" },
+          { k: "C", t: "Lam Kinh Festival", tr: "Lễ hội Lam Kinh" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn theo tài liệu gốc là B ('Am Tien Festival').",
+      },
+      {
+        id: 144,
+        cat: "culture",
+        q: ".....is one of the most traditional and typical festivals in Thanh Hoa which was attached to the name and career of National hero- Le Loi.",
+        trans: "Lễ hội nào ở Thanh Hóa gắn với tên tuổi và sự nghiệp của Anh hùng dân tộc Lê Lợi?",
+        opts: [
+          { k: "A", t: "The Lam Kinh Festival", tr: "Lễ hội Lam Kinh" },
+          { k: "B", t: "The Am Tien Festival", tr: "Lễ hội Am Tiên" },
+          { k: "C", t: "The Ba Trieu Temple Festival", tr: "Lễ hội đền Bà Triệu" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn theo tài liệu gốc là C ('The Ba Trieu Temple Festival').",
+      },
+      {
+        id: 145,
+        cat: "culture",
+        q: ".... is often cited as one of Hanoi's most picturesque tourist attractions. Originally, it was built as a university in 1070 dedicated to Confucius, Scholars and Sages. Also the building is extremely well preserved and is a superb example of traditional-style Vietnamese architecture.",
+        trans: "Địa danh nào ở Hà Nội vốn được xây dựng làm trường đại học năm 1070 để thờ Khổng Tử và các bậc hiền triết?",
+        opts: [
+          { k: "A", t: "Tran Quoc Pagoda", tr: "Chùa Trấn Quốc" },
+          { k: "B", t: "One Pillar Pagoda", tr: "Chùa Một Cột" },
+          { k: "C", t: "The Temple of Literature", tr: "Văn Miếu – Quốc Tử Giám" },
+        ],
+        ans: "C",
+        exp: "Văn Miếu – Quốc Tử Giám ('The Temple of Literature') là quần thể di tích nổi tiếng ở Hà Nội thờ Khổng Tử và các bậc hiền triết.",
+      },
+      {
+        id: 146,
+        cat: "culture",
+        q: "Located in Ba Thuoc and Quan Hoa districts, Thanh Hoa province, ........was established in 1999 to protect the area's biodiversity. You will find a mix of pristine forest and cultivated rice terraces. It's a perfect landscape for trekking, and multi-day hikes are a favorite activity.",
+        trans: "Khu bảo tồn thiên nhiên nào ở Bá Thước và Quan Hóa được thành lập năm 1999 để bảo vệ đa dạng sinh học, nổi tiếng với rừng nguyên sinh và ruộng bậc thang?",
+        opts: [
+          { k: "A", t: "Ben En National Park", tr: "Vườn quốc gia Bến En" },
+          { k: "B", t: "Cam Luong Spring of Holy Fish", tr: "Suối cá thần Cẩm Lương" },
+          { k: "C", t: "Pu Luong Nature Reserve", tr: "Khu bảo tồn thiên nhiên Pù Luông" },
+        ],
+        ans: "C",
+        exp: "Khu bảo tồn thiên nhiên Pù Luông ('Pu Luong Nature Reserve') nằm ở Bá Thước và Quan Hóa, nổi bật với rừng nguyên sinh, ruộng bậc thang và hoạt động trekking.",
+      },
+      {
+        id: 147,
+        cat: "culture",
+        q: "Located in the central part of Pu Luong Nature Reserve, the name \"......\" is the combination of three small villages of the Thai ethnic group in Ba Thuoc district, Thanh Hoa province. Local people also call the place as \"Gateway to heaven\".",
+        trans: "Địa danh nào là tên ghép của ba bản nhỏ của người Thái ở huyện Bá Thước, còn được gọi là “Cổng trời”?",
+        opts: [
+          { k: "A", t: "Hieu Village", tr: "Bản Hiêu" },
+          { k: "B", t: "Son- Ba- Muoi", tr: "Sơn – Bá – Mười" },
+          { k: "C", t: "Pu Luong Retreat", tr: "Khu nghỉ dưỡng Pù Luông Retreat" },
+        ],
+        ans: "B",
+        exp: "'Son - Ba - Muoi' (Sơn, Bá, Mười) là tên ghép của ba bản người Thái ở vùng cao huyện Bá Thước, thuộc Pù Luông.",
+      },
+      {
+        id: 148,
+        cat: "culture",
+        q: "....... originates from a big cave inside the Bo Um mountain, Ngoc village, Cam Luong commune. There are thousands of fish living in this cave. Local people never catch the fish in the spring because they are holy fish in their beliefs.",
+        trans: "Địa điểm nào bắt nguồn từ hang lớn trong núi Bồ Um, xã Ngọc, Cẩm Lương, nơi có hàng nghìn con cá được người dân xem là cá thần?",
+        opts: [
+          { k: "A", t: "Ben En National Park", tr: "Vườn quốc gia Bến En" },
+          { k: "B", t: "Cam Luong Spring of Holy Fish", tr: "Suối cá thần Cẩm Lương" },
+          { k: "C", t: "Pu Luong Nature Reserve", tr: "Khu bảo tồn thiên nhiên Pù Luông" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn theo tài liệu gốc là C ('Pu Luong Nature Reserve').",
+      },
+      {
+        id: 149,
+        cat: "culture",
+        q: "The place covers an area of 16,000 ha of forest, mountain and lake mixed up together with the diversified fauna and flora. Located in the southwest of Nhu Thanh district, ..... creates a magnificent natural beauty to experience.",
+        trans: "Vườn quốc gia nào ở phía tây nam huyện Như Thanh có diện tích khoảng 16.000 ha rừng, núi và hồ với hệ động thực vật đa dạng?",
+        opts: [
+          { k: "A", t: "Pu Luong Nature Reserve", tr: "Khu bảo tồn thiên nhiên Pù Luông" },
+          { k: "B", t: "Ben En National Park", tr: "Vườn quốc gia Bến En" },
+          { k: "C", t: "Cam Luong Spring of Holy Fish", tr: "Suối cá thần Cẩm Lương" },
+        ],
+        ans: "B",
+        exp: "Vườn quốc gia Bến En ('Ben En National Park') ở huyện Như Thanh (Thanh Hóa) có khoảng 16.000 ha với rừng, núi và hồ.",
+      },
+      {
+        id: 150,
+        cat: "culture",
+        q: "In 1076, the ....... or Imperial Academy was established during the Reign of Ly Nhan Tong to educate Vietnam's bureaucrats, nobles, royalty, and other members of the elite. It is also known as the first university in Vietnam.",
+        trans: "Quốc Tử Giám được thành lập năm 1076 dưới triều vua Lý Nhân Tông để đào tạo tầng lớp quan lại, quý tộc và được xem là trường đại học đầu tiên của Việt Nam?",
+        opts: [
+          { k: "A", t: "One Pillar Pagoda", tr: "Chùa Một Cột" },
+          { k: "B", t: "Temple of Literature", tr: "Văn Miếu – Quốc Tử Giám" },
+          { k: "C", t: "Temple of Later Le Dynasty", tr: "Đền thờ Hậu Lê" },
+        ],
+        ans: "A",
+        exp: "Đáp án chuẩn theo tài liệu gốc là A ('One Pillar Pagoda').",
+      },
+      {
+        id: 151,
+        cat: "culture",
+        q: "The southwest region of Vietnam has many rivers and for thousands of years, the locals have learned their way to adapt to the environment, creating a fascinating river culture. Therefore, this area creates the most beautiful.......in Vietnam. From a casual means of livelihood, now it is a charming aspect of the local culture and one of the captivating experiences in Mekong Delta.",
+        trans: "Vùng Tây Nam Việt Nam có nhiều sông ngòi và hình thành văn hóa sông nước đặc sắc ở đồng bằng sông Cửu Long.",
+        opts: [
+          { k: "A", t: "Forest", tr: "Rừng" },
+          { k: "B", t: "Floating markets", tr: "Chợ nổi" },
+          { k: "C", t: "Mountain", tr: "Núi" },
+        ],
+        ans: "C",
+        exp: "Đáp án chuẩn theo tài liệu gốc là C ('Mountain').",
+      },
+      {
+        id: 152,
+        cat: "culture",
+        q: "...... is the capital of an ancient Vietnamese kingdom called Dai Co Viet in the 10th century. This small kingdom covered an area of only 300 hectares, and reigned from the 10th century, during the Dinh and Le Dynasties, until to the 11th century, during the Ly Dynasty.",
+        trans: "Địa danh nào là kinh đô của nước Đại Cồ Việt vào thế kỷ X, dưới các triều Đinh và Tiền Lê?",
+        opts: [
+          { k: "A", t: "Hue Imperial City", tr: "Kinh thành Huế" },
+          { k: "B", t: "Imperial Citadel of Thang Long", tr: "Hoàng thành Thăng Long" },
+          { k: "C", t: "Hoa Lu Ancient Capital", tr: "Cố đô Hoa Lư" },
+        ],
+        ans: "B",
+        exp: "Đáp án chuẩn theo tài liệu gốc là B ('Imperial Citadel of Thang Long').",
+      },
+      {
+        id: 153,
+        cat: "culture",
+        q: "......is a UNESCO World Heritage Site and is located in the city of Hue in central Vietnam. Hue was founded as the Vietnam capital city by Gia Long, the first king of the Nguyen Dynasty in 1802. It held this position for nine Nguyen dynasties until 1945.",
+        trans: "Quần thể di tích nào là Di sản thế giới UNESCO tại thành phố Huế, từng là kinh đô Việt Nam từ năm 1802 đến 1945?",
+        opts: [
+          { k: "A", t: "Temple of Later Le Dynasty", tr: "Đền thờ Hậu Lê" },
+          { k: "B", t: "Imperial Citadel of Thang Long", tr: "Hoàng thành Thăng Long" },
+          { k: "C", t: "Complex of Hue Monuments", tr: "Quần thể di tích Cố đô Huế" },
+        ],
+        ans: "C",
+        exp: "Quần thể di tích Cố đô Huế ('Complex of Hue Monuments') là Di sản thế giới UNESCO và là kinh đô triều Nguyễn từ năm 1802 đến 1945.",
+      },
+      {
+        id: 154,
+        cat: "culture",
+        q: "......is associated with the King- Tran Nhan Tong (1258-1308). In October 1299, the successor king was capable of handling the kingdom well and the country was at peace, He gave up the mundane world and went to this mountain practice as a Buddhist monk and started Zen Buddhism in Vietnam.",
+        trans: "Ngôi chùa nào gắn với vua Trần Nhân Tông, người lên núi tu hành năm 1299 và khởi xướng Thiền phái Trúc Lâm?",
+        opts: [
+          { k: "A", t: "Bai Dinh Pagoda", tr: "Chùa Bái Đính" },
+          { k: "B", t: "Tam Chuc Pagoda", tr: "Chùa Tam Chúc" },
+          { k: "C", t: "Yen Tu Pagoda", tr: "Chùa Yên Tử" },
+        ],
+        ans: "C",
+        exp: "Vua Trần Nhân Tông đi tu ở Yên Tử ('Yen Tu Pagoda') và sáng lập Thiền phái Trúc Lâm Yên Tử.",
+      },
+      {
+        id: 155,
+        cat: "culture",
+        q: "...... once a major Southeast Asian trading post in the 16th and 17th centuries, is basically a living museum that houses old-town architecture. Some notable heritage buildings include Chinese temples, a Japanese-designed bridge, pagodas, wooden shop-houses, French-colonial houses, and old canals. The place was declared a UNESCO World Heritage site in December 1999.",
+        trans: "Đô thị cổ nào từng là thương cảng lớn ở Đông Nam Á trong thế kỷ XVI–XVII, có kiến trúc phố cổ và được UNESCO công nhận năm 1999?",
+        opts: [
+          { k: "A", t: "Ha Noi Old Town", tr: "Phố cổ Hà Nội" },
+          { k: "B", t: "Hoi An Old Town", tr: "Phố cổ Hội An" },
+          { k: "C", t: "Dong Van Old Town", tr: "Phố cổ Đồng Văn" },
+        ],
+        ans: "B",
+        exp: "Phố cổ Hội An ('Hoi An Old Town') là thương cảng lớn thế kỷ XVI–XVII và được công nhận Di sản văn hóa thế giới tháng 12/1999.",
+      },
+      {
+        id: 156,
+        cat: "culture",
+        q: "......is the city situated in the north-central part of France. People were living along the Seine River by about 7600 BCE. The modern city has spread from the island and far beyond both banks of the Seine. This place is also known as 'the City of Light'.",
+        trans: "Thành phố nào của Pháp nằm bên sông Seine và được mệnh danh là “Kinh đô ánh sáng”?",
+        opts: [
+          { k: "A", t: "Nice", tr: "Thành phố Nice" },
+          { k: "B", t: "Paris", tr: "Thành phố Paris" },
+          { k: "C", t: "Lyon", tr: "Thành phố Lyon" },
+        ],
+        ans: "B",
+        exp: "Paris nằm bên sông Seine và nổi tiếng với danh xưng 'the City of Light' (Kinh đô ánh sáng).",
+      },
+      {
+        id: 157,
+        cat: "culture",
+        q: "...... is a prehistoric monument in Wiltshire, England, two miles west of Amesbury. It consists of a ring of standing stones, each around 13 feet high, seven feet wide, and weighing around 25 tons. The stones are set within earthworks in the middle of the densest complex of Neolithic and Age monuments in England.",
+        trans: "Di tích tiền sử nào ở Wiltshire, Anh, gồm vòng tròn các cột đá khổng lồ và nằm gần Amesbury?",
+        opts: [
+          { k: "A", t: "Stonehenge", tr: "Di tích Stonehenge" },
+          { k: "B", t: "London", tr: "Thành phố London" },
+          { k: "C", t: "Scotland", tr: "Scotland" },
+        ],
+        ans: "A",
+        exp: "Stonehenge là di tích vòng tròn đá cự thạch tiền sử nổi tiếng ở Wiltshire, Anh.",
+      },
+      {
+        id: 158,
+        cat: "culture",
+        q: "......is a temple complex in Cambodia and the largest religious monument in the world. Originally constructed as a Hindu temple which dedicated to the God Vishnu for the Khmer Empire. It was gradually transformed into a Buddhist temple towards the end of the 12th century and it is also described as a \"Hindu-Buddhist\" temple.",
+        trans: "Khu đền nào ở Campuchia ban đầu được xây dựng để thờ thần Vishnu của đế quốc Khmer, sau chuyển dần thành đền Phật giáo?",
+        opts: [
+          { k: "A", t: "Angkor Wat", tr: "Quần thể Angkor Wat" },
+          { k: "B", t: "Phnom Penh", tr: "Thủ đô Phnom Penh" },
+          { k: "C", t: "Siem Reap", tr: "Thành phố Siem Reap" },
+        ],
+        ans: "A",
+        exp: "Angkor Wat ở Campuchia ban đầu là đền thờ Ấn Độ giáo (thờ thần Vishnu), sau chuyển sang Phật giáo vào cuối thế kỷ XII.",
+      },
+    ];
+
+    const CATEGORY_LABELS = {
+      vocab: "Từ vựng & Ngữ pháp",
+      dialogue: "Hội thoại & Tình huống",
+      culture: "Điểm đến, Văn hóa & Lịch sử",
+    };
+
+    const DISPLAY_LETTERS = ["A", "B", "C", "D"];
+
+    /** Fisher-Yates shuffle returning a new array */
+    function shuffleArray(items) {
+      const arr = items.slice();
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function formatCâuCode(id) {
+      return `CÂU ${String(id).padStart(3, "0")}`;
+    }
+
+    // Quiz session state
+    let sessionList = [];
+    let currentIdx = 0;
+    let answersMap = {}; // { [sessionIndex]: selectedOriginalKey }
+
+    // DOM elements
+    const tabQuizBtn = document.getElementById("tabQuizBtn");
+    const tabReferenceBtn = document.getElementById("tabReferenceBtn");
+    const quizView = document.getElementById("quizView");
+    const referenceView = document.getElementById("referenceView");
+
+    const categorySelect = document.getElementById("categorySelect");
+    const countSelect = document.getElementById("countSelect");
+    const shuffleQuestionsToggle = document.getElementById("shuffleQuestionsToggle");
+    const shuffleOptionsToggle = document.getElementById("shuffleOptionsToggle");
+    const startShuffleBtn = document.getElementById("startShuffleBtn");
+    const headerRestartBtn = document.getElementById("headerRestartBtn");
+    const sidebarShuffleBtn = document.getElementById("sidebarShuffleBtn");
+
+    const statProgress = document.getElementById("statProgress");
+    const statCorrect = document.getElementById("statCorrect");
+    const statWrong = document.getElementById("statWrong");
+    const statStreakScore = document.getElementById("statStreakScore");
+    const progressBarFill = document.getElementById("progressBarFill");
+
+    const activeQuizGrid = document.getElementById("activeQuizGrid");
+    const questionCard = document.getElementById("questionCard");
+    const qCounterBadge = document.getElementById("qCounterBadge");
+    const qSourceBadge = document.getElementById("qSourceBadge");
+    const qCategoryBadge = document.getElementById("qCategoryBadge");
+    const qStatusPill = document.getElementById("qStatusPill");
+    const questionPrompt = document.getElementById("questionPrompt");
+    const optionsContainer = document.getElementById("optionsContainer");
+
+    const feedbackPanel = document.getElementById("feedbackPanel");
+    const feedbackTitle = document.getElementById("feedbackTitle");
+    const feedbackTranslation = document.getElementById("feedbackTranslation");
+    const feedbackExplanation = document.getElementById("feedbackExplanation");
+    const feedbackSourceNote = document.getElementById("feedbackSourceNote");
+
+    const prevQuestionBtn = document.getElementById("prevQuestionBtn");
+    const nextQuestionBtn = document.getElementById("nextQuestionBtn");
+    const finishEarlyBtn = document.getElementById("finishEarlyBtn");
+
+    const questionNavigatorGrid = document.getElementById("questionNavigatorGrid");
+    const navSummaryText = document.getElementById("navSummaryText");
+
+    const summarySection = document.getElementById("summarySection");
+    const summaryHeadline = document.getElementById("summaryHeadline");
+    const summarySubtext = document.getElementById("summarySubtext");
+    const sumPercent = document.getElementById("sumPercent");
+    const sumCorrect = document.getElementById("sumCorrect");
+    const sumWrong = document.getElementById("sumWrong");
+    const sumUnanswered = document.getElementById("sumUnanswered");
+    const summaryReshuffleBtn = document.getElementById("summaryReshuffleBtn");
+    const summaryReviewAllBtn = document.getElementById("summaryReviewAllBtn");
+    const missedReviewWrap = document.getElementById("missedReviewWrap");
+    const missedCountLabel = document.getElementById("missedCountLabel");
+    const missedReviewList = document.getElementById("missedReviewList");
+
+    const refSearchInput = document.getElementById("refSearchInput");
+    const refClearBtn = document.getElementById("refClearBtn");
+    const refResultCount = document.getElementById("refResultCount");
+    const referenceCardsList = document.getElementById("referenceCardsList");
+
+    function getFilteredPool() {
+      const cat = categorySelect.value;
+      if (cat === "all") return QUESTIONS_BANK.slice();
+      if (cat === "flagged") return QUESTIONS_BANK.filter((q) => Boolean(q.note));
+      return QUESTIONS_BANK.filter((q) => q.cat === cat);
+    }
+
+    function startNewQuizSession(forceShuffle = true) {
+      let pool = getFilteredPool();
+      const shouldShuffleQ = forceShuffle ? shuffleQuestionsToggle.checked : shuffleQuestionsToggle.checked;
+      const shouldShuffleO = shuffleOptionsToggle.checked;
+
+      if (shouldShuffleQ) {
+        pool = shuffleArray(pool);
+      }
+
+      const rawCount = countSelect.value;
+      const limit = rawCount === "all" ? pool.length : Math.min(Number(rawCount), pool.length);
+
+      sessionList = pool.slice(0, limit).map((q) => ({
+        ...q,
+        renderedOpts: shouldShuffleO ? shuffleArray(q.opts) : q.opts.slice(),
+      }));
+
+      currentIdx = 0;
+      answersMap = {};
+
+      summarySection.classList.add("hidden");
+      activeQuizGrid.classList.remove("hidden");
+
+      renderNavigator();
+      renderCurrentQuestion();
+      updateStats();
+    }
+
+    function computeStats() {
+      const total = sessionList.length;
+      let correct = 0;
+      let wrong = 0;
+      let currentStreak = 0;
+      let maxStreak = 0;
+
+      for (let i = 0; i < total; i++) {
+        const chosen = answersMap[i];
+        if (chosen !== undefined) {
+          if (chosen === sessionList[i].ans) {
+            correct++;
+            currentStreak++;
+            if (currentStreak > maxStreak) maxStreak = currentStreak;
+          } else {
+            wrong++;
+            currentStreak = 0;
+          }
+        }
+      }
+
+      const answered = correct + wrong;
+      const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+
+      return { total, answered, correct, wrong, currentStreak, maxStreak, accuracy };
+    }
+
+    function updateStats() {
+      const { total, answered, correct, wrong, currentStreak, accuracy } = computeStats();
+      statProgress.textContent = `${answered} / ${total}`;
+      statCorrect.textContent = String(correct);
+      statWrong.textContent = String(wrong);
+      statStreakScore.textContent = `${currentStreak} 🔥 • ${accuracy}%`;
+      const pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+      progressBarFill.style.width = `${pct}%`;
+      navSummaryText.textContent = `${answered}/${total} đã làm`;
+    }
+
+    function renderNavigator() {
+      questionNavigatorGrid.innerHTML = "";
+      sessionList.forEach((q, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = String(idx + 1);
+        btn.title = `Câu ${idx + 1} (${formatCâuCode(q.id)})`;
+
+        const chosen = answersMap[idx];
+        let cls =
+          "h-8 rounded-lg text-xs font-bold border transition cursor-pointer flex items-center justify-center ";
+
+        if (idx === currentIdx) {
+          cls += "bg-teal-700 text-white border-teal-800 ring-2 ring-teal-300";
+        } else if (chosen !== undefined) {
+          if (chosen === q.ans) {
+            cls += "bg-emerald-100 text-emerald-900 border-emerald-400 hover:bg-emerald-200";
+          } else {
+            cls += "bg-rose-100 text-rose-900 border-rose-400 hover:bg-rose-200";
+          }
+        } else {
+          cls += "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
+        }
+
+        btn.className = cls;
+        btn.addEventListener("click", () => {
+          currentIdx = idx;
+          summarySection.classList.add("hidden");
+          activeQuizGrid.classList.remove("hidden");
+          renderNavigator();
+          renderCurrentQuestion();
+        });
+
+        questionNavigatorGrid.appendChild(btn);
+      });
+    }
+
+    function renderCurrentQuestion() {
+      if (!sessionList.length) return;
+      const q = sessionList[currentIdx];
+      const chosenKey = answersMap[currentIdx];
+      const isAnswered = chosenKey !== undefined;
+
+      qCounterBadge.textContent = `Câu ${currentIdx + 1} / ${sessionList.length}`;
+      qSourceBadge.textContent = `Đề gốc: ${formatCâuCode(q.id)}`;
+      qCategoryBadge.textContent = CATEGORY_LABELS[q.cat] || "Tổng hợp";
+      questionPrompt.textContent = q.q;
+
+      if (!isAnswered) {
+        qStatusPill.textContent = "Chọn 1 đáp án để xem dịch & giải thích";
+        qStatusPill.className = "text-xs font-bold text-slate-400";
+      } else if (chosenKey === q.ans) {
+        qStatusPill.textContent = "✓ Đã trả lời đúng";
+        qStatusPill.className = "text-xs font-extrabold text-emerald-700";
+      } else {
+        qStatusPill.textContent = "✕ Đã trả lời sai";
+        qStatusPill.className = "text-xs font-extrabold text-rose-700";
+      }
+
+      optionsContainer.innerHTML = "";
+      q.renderedOpts.forEach((optObj, idx) => {
+        const displayLabel = DISPLAY_LETTERS[idx] || optObj.k;
+        const btn = document.createElement("button");
+        btn.type = "button";
+
+        let btnCls =
+          "w-full text-left rounded-xl border-2 px-4 py-3.5 transition flex items-start gap-3.5 ";
+        let badgeCls =
+          "w-7 h-7 rounded-lg font-display font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5 ";
+
+        if (isAnswered) {
+          btn.disabled = true;
+          if (optObj.k === q.ans) {
+            btnCls += "bg-emerald-50/90 border-emerald-600 text-slate-900 shadow-xs";
+            badgeCls += "bg-emerald-600 text-white";
+          } else if (optObj.k === chosenKey && chosenKey !== q.ans) {
+            btnCls += "bg-rose-50/90 border-rose-500 text-slate-900";
+            badgeCls += "bg-rose-600 text-white";
+          } else {
+            btnCls += "bg-slate-50/60 border-slate-200 text-slate-500 opacity-80";
+            badgeCls += "bg-slate-200 text-slate-600";
+          }
+        } else {
+          btnCls +=
+            "bg-white hover:bg-teal-50/50 border-slate-200 hover:border-teal-600 text-slate-800 cursor-pointer shadow-2xs";
+          badgeCls += "bg-slate-100 text-slate-800 border border-slate-300";
+        }
+
+        btn.className = btnCls;
+
+        const keyBadge = document.createElement("span");
+        keyBadge.className = badgeCls;
+        keyBadge.textContent = displayLabel;
+
+        const textWrap = document.createElement("div");
+        textWrap.className = "flex-1 min-w-0";
+
+        const mainLine = document.createElement("div");
+        mainLine.className = "font-semibold text-sm sm:text-base leading-snug";
+        mainLine.textContent = optObj.t;
+
+        textWrap.appendChild(mainLine);
+
+        if (isAnswered) {
+          const transLine = document.createElement("div");
+          let transCls = "text-xs sm:text-sm mt-1 leading-snug ";
+          if (optObj.k === q.ans) {
+            transCls += "text-emerald-800 font-semibold";
+          } else if (optObj.k === chosenKey) {
+            transCls += "text-rose-800 font-medium";
+          } else {
+            transCls += "text-slate-500";
+          }
+          transLine.className = transCls;
+          transLine.textContent = `Dịch: ${optObj.tr}`;
+          textWrap.appendChild(transLine);
+        }
+
+        btn.appendChild(keyBadge);
+        btn.appendChild(textWrap);
+
+        if (!isAnswered) {
+          btn.addEventListener("click", () => selectAnswer(optObj.k));
+        }
+
+        optionsContainer.appendChild(btn);
+      });
+
+      if (isAnswered) {
+        renderFeedback(q, chosenKey);
+      } else {
+        feedbackPanel.classList.add("hidden");
+      }
+
+      prevQuestionBtn.disabled = currentIdx === 0;
+      nextQuestionBtn.textContent =
+        currentIdx === sessionList.length - 1 ? "Hoàn tất & Xem kết quả ✓" : "Câu tiếp theo →";
+    }
+
+    function selectAnswer(chosenOriginalKey) {
+      answersMap[currentIdx] = chosenOriginalKey;
+      updateStats();
+      renderNavigator();
+      renderCurrentQuestion();
+    }
+
+    function renderFeedback(q, chosenKey) {
+      const isRight = chosenKey === q.ans;
+      const rightOpt = q.opts.find((o) => o.k === q.ans);
+      const chosenOpt = q.opts.find((o) => o.k === chosenKey);
+
+      feedbackPanel.classList.remove("hidden");
+      feedbackPanel.className =
+        "mt-6 rounded-2xl border p-4 sm:p-5 space-y-3.5 animate-feedback " +
+        (isRight
+          ? "bg-emerald-50/70 border-emerald-300"
+          : "bg-rose-50/60 border-rose-300");
+
+      if (isRight) {
+        feedbackTitle.className = "font-display font-extrabold text-base sm:text-lg text-emerald-800";
+        feedbackTitle.textContent = `✓ Chính xác! Đáp án đúng: ${rightOpt ? `${rightOpt.t} (${rightOpt.tr})` : q.ans}`;
+      } else {
+        feedbackTitle.className = "font-display font-extrabold text-base sm:text-lg text-rose-800";
+        const chosenText = chosenOpt ? `${chosenOpt.t} [${chosenOpt.tr}]` : chosenKey;
+        const rightText = rightOpt ? `${rightOpt.t} [${rightOpt.tr}]` : q.ans;
+        feedbackTitle.textContent = `✕ Bạn chọn: ${chosenText} — Đáp án đúng là: ${rightText}`;
+      }
+
+      feedbackTranslation.textContent = q.trans;
+      feedbackExplanation.textContent = q.exp;
+
+      if (q.note) {
+        feedbackSourceNote.classList.remove("hidden");
+        feedbackSourceNote.textContent = q.note;
+      } else {
+        feedbackSourceNote.classList.add("hidden");
+      }
+    }
+
+    function showSummaryScreen() {
+      const { total, answered, correct, wrong, accuracy } = computeStats();
+      const unanswered = Math.max(0, total - answered);
+      const overallPct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+      sumPercent.textContent = `${overallPct}%`;
+      sumCorrect.textContent = String(correct);
+      sumWrong.textContent = String(wrong);
+      sumUnanswered.textContent = String(unanswered);
+
+      if (overallPct >= 90) {
+        summaryHeadline.textContent = "Xuất sắc! Bạn làm chủ kiến thức Tiếng Anh Du lịch 2";
+        summarySubtext.textContent = `Bạn đạt ${correct}/${total} câu (${overallPct}%). Hãy bấm làm lại & trộn đề mới để giữ vững phong độ!`;
+      } else if (overallPct >= 70) {
+        summaryHeadline.textContent = "Làm tốt lắm! Nền tảng của bạn khá chắc";
+        summarySubtext.textContent = `Bạn trả lời đúng ${correct}/${total} câu (${overallPct}%). Xem lại các câu chưa đúng bên dưới rồi trộn đề làm lại nhé.`;
+      } else {
+        summaryHeadline.textContent = "Khởi đầu tốt! Hãy ôn thêm các câu sai nhé";
+        summarySubtext.textContent = `Bạn đúng ${correct}/${total} câu (${overallPct}%). Mỗi lần làm lại hệ thống sẽ trộn câu và đáp án mới.`;
+      }
+
+      // Build list of missed or unanswered questions
+      const missedItems = [];
+      sessionList.forEach((q, idx) => {
+        const chosen = answersMap[idx];
+        if (chosen !== q.ans) {
+          missedItems.push({ q, idx, chosen });
+        }
+      });
+
+      if (missedItems.length > 0) {
+        missedReviewWrap.classList.remove("hidden");
+        missedCountLabel.textContent = String(missedItems.length);
+        missedReviewList.innerHTML = "";
+
+        missedItems.forEach(({ q, idx, chosen }) => {
+          const rightOpt = q.opts.find((o) => o.k === q.ans);
+          const chosenOpt = chosen ? q.opts.find((o) => o.k === chosen) : null;
+
+          const card = document.createElement("div");
+          card.className = "rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2 text-left";
+
+          card.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800">
+                Lượt này: Câu ${idx + 1} • ${formatCâuCode(q.id)}
+              </span>
+              <button
+                type="button"
+                data-jump-idx="${idx}"
+                class="text-xs font-bold text-teal-700 hover:underline cursor-pointer"
+              >
+                Mở câu này trong Quiz →
+              </button>
+            </div>
+            <p class="font-bold text-sm sm:text-base text-slate-900 whitespace-pre-line">${escapeHtml(q.q)}</p>
+            <p class="text-xs sm:text-sm text-slate-700"><strong class="text-teal-800">Dịch:</strong> ${escapeHtml(q.trans)}</p>
+            <p class="text-xs sm:text-sm">
+              <strong class="text-rose-700">Bạn chọn:</strong> ${escapeHtml(chosenOpt ? `${chosenOpt.t} (${chosenOpt.tr})` : "Chưa chọn")} •
+              <strong class="text-emerald-700">Đáp án đúng:</strong> ${escapeHtml(rightOpt ? `${rightOpt.t} (${rightOpt.tr})` : q.ans)}
+            </p>
+            <p class="text-xs sm:text-sm text-slate-600"><strong class="text-sky-800">Giải thích:</strong> ${escapeHtml(q.exp)}</p>
+          `;
+
+          const jumpBtn = card.querySelector("[data-jump-idx]");
+          jumpBtn.addEventListener("click", () => {
+            currentIdx = idx;
+            summarySection.classList.add("hidden");
+            activeQuizGrid.classList.remove("hidden");
+            renderNavigator();
+            renderCurrentQuestion();
+          });
+
+          missedReviewList.appendChild(card);
+        });
+      } else {
+        missedReviewWrap.classList.add("hidden");
+      }
+
+      activeQuizGrid.classList.add("hidden");
+      summarySection.classList.remove("hidden");
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // ==================== REFERENCE BANK (ALL 158 QUESTIONS) ====================
+    function renderReferenceBank() {
+      const query = refSearchInput.value.trim().toLowerCase();
+      const filtered = QUESTIONS_BANK.filter((q) => {
+        if (!query) return true;
+        const codeStr = formatCâuCode(q.id).toLowerCase();
+        const plainNum = String(q.id);
+        const inOpts = q.opts.some(
+          (o) => o.t.toLowerCase().includes(query) || o.tr.toLowerCase().includes(query)
+        );
+        return (
+          codeStr.includes(query) ||
+          plainNum === query ||
+          q.q.toLowerCase().includes(query) ||
+          q.trans.toLowerCase().includes(query) ||
+          q.exp.toLowerCase().includes(query) ||
+          (q.note && q.note.toLowerCase().includes(query)) ||
+          inOpts
+        );
+      });
+
+      refResultCount.textContent = `Hiển thị ${filtered.length} / ${QUESTIONS_BANK.length} câu`;
+      referenceCardsList.innerHTML = "";
+
+      if (!filtered.length) {
+        referenceCardsList.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-slate-500 text-sm">
+            Không tìm thấy câu hỏi nào khớp với từ khóa "<strong>${escapeHtml(query)}</strong>".
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((q) => {
+        const rightOpt = q.opts.find((o) => o.k === q.ans);
+        const card = document.createElement("article");
+        card.className = "bg-white rounded-2xl border border-slate-200/90 shadow-soft p-4 sm:p-5 space-y-2.5";
+
+        const optsHtml = q.opts
+          .map((o) => {
+            const isRight = o.k === q.ans;
+            return `
+              <div class="rounded-xl px-3 py-2 text-xs sm:text-sm border ${
+                isRight
+                  ? "bg-emerald-50 border-emerald-400 text-emerald-950 font-semibold"
+                  : "bg-slate-50 border-slate-200/80 text-slate-700"
+              }">
+                <span class="font-extrabold mr-1.5">${o.k}.</span>
+                <span>${escapeHtml(o.t)}</span>
+                <span class="text-slate-500 font-normal"> — ${escapeHtml(o.tr)}</span>
+                ${isRight ? ' <span class="ml-1.5 text-xs font-extrabold text-emerald-700">(Đáp án)</span>' : ""}
+              </div>
+            `;
+          })
+          .join("");
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-teal-100 text-teal-900">
+                ${formatCâuCode(q.id)}
+              </span>
+              <span class="text-xs font-semibold text-slate-500">
+                ${CATEGORY_LABELS[q.cat] || ""}
+              </span>
+            </div>
+            <span class="text-xs font-extrabold text-emerald-700">
+              Đáp án: ${q.ans}${rightOpt ? ` (${escapeHtml(rightOpt.t)})` : ""}
+            </span>
+          </div>
+
+          <p class="font-bold text-sm sm:text-base text-slate-900 whitespace-pre-line">${escapeHtml(q.q)}</p>
+          <p class="text-xs sm:text-sm text-teal-900 bg-teal-50/60 border border-teal-200/60 rounded-xl px-3 py-2">
+            <strong>Dịch:</strong> ${escapeHtml(q.trans)}
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-2 pt-1">${optsHtml}</div>
+
+          <p class="text-xs sm:text-sm text-slate-600 pt-1">
+            <strong class="text-sky-800">Giải thích:</strong> ${escapeHtml(q.exp)}
+          </p>
+          ${
+            q.note
+              ? `<div class="rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 text-xs text-amber-900 font-medium">${escapeHtml(q.note)}</div>`
+              : ""
+          }
+        `;
+
+        referenceCardsList.appendChild(card);
+      });
+    }
+
+    function switchTab(tabName) {
+      if (tabName === "quiz") {
+        quizView.classList.remove("hidden");
+        referenceView.classList.add("hidden");
+        tabQuizBtn.className =
+          "px-3 py-1.5 rounded-lg bg-white text-teal-900 shadow-sm transition cursor-pointer";
+        tabReferenceBtn.className =
+          "px-3 py-1.5 rounded-lg text-white/90 hover:text-white transition cursor-pointer";
+      } else {
+        quizView.classList.add("hidden");
+        referenceView.classList.remove("hidden");
+        tabReferenceBtn.className =
+          "px-3 py-1.5 rounded-lg bg-white text-teal-900 shadow-sm transition cursor-pointer";
+        tabQuizBtn.className =
+          "px-3 py-1.5 rounded-lg text-white/90 hover:text-white transition cursor-pointer";
+        renderReferenceBank();
+      }
+    }
+
+    // Event bindings
+    tabQuizBtn.addEventListener("click", () => switchTab("quiz"));
+    tabReferenceBtn.addEventListener("click", () => switchTab("reference"));
+
+    startShuffleBtn.addEventListener("click", () => startNewQuizSession(true));
+    headerRestartBtn.addEventListener("click", () => {
+      switchTab("quiz");
+      startNewQuizSession(true);
+    });
+    sidebarShuffleBtn.addEventListener("click", () => startNewQuizSession(true));
+    summaryReshuffleBtn.addEventListener("click", () => startNewQuizSession(true));
+
+    categorySelect.addEventListener("change", () => startNewQuizSession(true));
+    countSelect.addEventListener("change", () => startNewQuizSession(true));
+    shuffleQuestionsToggle.addEventListener("change", () => startNewQuizSession(true));
+    shuffleOptionsToggle.addEventListener("change", () => {
+      const prevShuffled = shuffleOptionsToggle.checked;
+      sessionList = sessionList.map((q) => ({
+        ...q,
+        renderedOpts: prevShuffled ? shuffleArray(q.opts) : q.opts.slice(),
+      }));
+      renderCurrentQuestion();
+    });
+
+    prevQuestionBtn.addEventListener("click", () => {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderNavigator();
+        renderCurrentQuestion();
+      }
+    });
+
+    nextQuestionBtn.addEventListener("click", () => {
+      if (currentIdx < sessionList.length - 1) {
+        currentIdx++;
+        renderNavigator();
+        renderCurrentQuestion();
+      } else {
+        showSummaryScreen();
+      }
+    });
+
+    finishEarlyBtn.addEventListener("click", showSummaryScreen);
+
+    summaryReviewAllBtn.addEventListener("click", () => {
+      currentIdx = 0;
+      summarySection.classList.add("hidden");
+      activeQuizGrid.classList.remove("hidden");
+      renderNavigator();
+      renderCurrentQuestion();
+    });
+
+    refSearchInput.addEventListener("input", renderReferenceBank);
+    refClearBtn.addEventListener("click", () => {
+      refSearchInput.value = "";
+      renderReferenceBank();
+    });
+
+    // Initialize quiz on load with both question & option shuffling enabled
+    startNewQuizSession(true);
+  </script>
+</body>
+</html>
